@@ -1,0 +1,1531 @@
+                             EuroHPC JOINT UNDERTAKING
+     DECISION OF THE GOVERNING BOARD OF THE EuroHPC JOINT
+                                UNDERTAKING No 6/2026
+Amending the Joint Undertaking's Work Programme and Budget for
+                          the year 2026 (Amendment No 1)
+THE GOVERNING BOARD OF THE EUROHPC JOINT UNDERTAKING,
+
+Having regard to Council Regulation (EU) 2021/1173 of 13 July 2021 on establishing the
+European High Performance Computing Joint Undertaking and repealing Regulation (EU)
+2018/1488, amended by the a Council Regulation (EU) 2024/1732 of 17 June 2024 as
+regards a EuroHPC Joint Undertaking initiative for start-ups in order to boost European
+leadership in trustworthy artificial intelligence, and as last amended by Council
+Regulation (EU) 2026/150 of 16 January 2026 introducing the AI Gigafactory and the
+Quantum Technology pillars (hereinafter, “the JU Regulation”),
+
+Having regard to the Regulation (EU) 2025/0103 of 19 December 2025 of the European
+Parliament and of the Council amending Regulations (EU) 2021/694, (EU) 2021/695,
+(EU) 2021/697, (EU) 2021/1153, (EU) 2023/1525 and 2024/795, as regards
+incentivising defence-related investments in the EU budget to implement the ReArm
+Europe Plan.
+
+Having regard to the Statutes of the European High Performance Computing Joint
+Undertaking annexed to the Regulation (thereinafter "Statutes"), and in particular to
+Articles 1(o), 7(5)(b), 9(4)(b) and (c) and 18 of thereof,
+
+Having regard to Decision of the Governing Board of the EuroHPC Joint Undertaking No
+3/2020, approving the Financial Rules of the EuroHPC Joint Undertaking 1 ,
+
+Having regard to Decision of the Governing Board of the EuroHPC Joint Undertaking No
+54/2025 of 5 December 2025 adopting the Joint Undertaking’s Work Programme and
+Budget for the year 2026,
+
+WHEREAS
+
+
+
+
+1
+  Readopted by Decision of the Governing Board of the EuroHPC Joint Undertaking No 17/2021, approving the
+re-adoption of Governing Board Decisions adopted under the framework of Regulation (EU) 2018/1488 and its
+updated Rules of Procedure in the view of Regulation (EU) 2021/1173.
+       (1) The annual Work Programme and budget needs to be amended for the first
+           time in 2026 to reflect the following change:
+
+             •   De-prioritisation of the AI factories Sovereign Cloud action (CEF) with
+                 the objective of repurposing the credits and using them for the
+                 deployment of AI Factories;
+    Furthermore, the budget is to be amended for the first time in 2026 to reflect the
+    following changes:
+             •   Reactivation in the 2026 budget of EUR 29 Million CEF commitment
+                 appropriations initially allocated to AI factories Sovereign Cloud
+                 action. In accordance with the JU Financial Rules, unused commitment
+                 credits may expire after four years (n+3) of their inscription in the
+                 budget. Therefore, we propose that those CEF commitment
+                 appropriations need to be re-activated in the 2026 budget in view of
+                 their immediate use for AI Factories.
+    For information to the Governing Board, the budgetary tables are also updated with
+    the external assigned revenue (commitment and payment appropriations) under
+    Title 4 of EuroHPC JU’s budget, following the signature of the Contribution
+    Agreement “EU-LAC Supercomputing Network for AI” with the European
+    Commission (DG INTPA), in order to manage additional activities which,
+    complement the JU’s current mandate.
+
+
+       (2) The Statutes of the EuroHPC JU confer on the Governing Board the powers to adopt
+           the annual work programme and its annual budget including the staff
+           establishment plan.
+       (3) The Executive Director of the EuroHPC Joint Undertaking submitted the amended
+           Work Programme to the Governing Board,
+       (4) The Governing Board discussed the following Decision at its 52nd meeting and
+
+
+
+    HAS ADOPTED THIS DECISION:
+
+                                           Article 1
+
+    The amended Annual Work Programme and Budget of the EuroHPC Joint Undertaking for
+    the year 2026 annexed to this decision is adopted.
+
+                                           Article 2
+
+    The Executive Director shall make the amended Annual Work Programme and Budget
+    2026 publicly available on the website of the EuroHPC Joint Undertaking.
+
+                                           Article 3
+
+2
+    This Decision shall enter into force on the date of its adoption.
+
+
+
+    Done at Luxembourg, on 10 March 2026
+
+
+
+                                                                        For the Governing Board
+
+
+
+
+                                                                                 Rafal Duczmal
+                                                                                      The Chair
+
+
+    Annex: Work Programme 2026
+
+
+
+
+3
+    WORK PROGRAMME and BUDGET
+    EuroHPC JOINT UNDERTAKING (JU)
+
+                2026
+
+
+
+
+4
+                                                     TABLE OF CONTENTS
+
+
+Table of Contents
+
+
+DRAFT ANNUAL WORK PROGRAMME YEAR 2026 ................................................. 6
+INTRODUCTION ............................................................................................................. 6
+OPERATIONS .................................................................................................................. 9
+TABLE OF ACTIONS WITH BUDGET ALLOCATION ............................................... 9
+AI FACTORIES PILLAR ............................................................................................... 12
+INFRASTRUCTURE PILLAR ....................................................................................... 13
+CONNECTED AND FEDERATED SUPERCOMPUTERS PILLAR............................ 16
+TECHNOLOGY PILLAR............................................................................................... 16
+APPLICATIONS PILLAR.............................................................................................. 17
+QUANTUM COMPUTING............................................................................................. 17
+COMPETENCES AND SKILLS PILLAR...................................................................... 18
+INTERNATIONAL COOPERATION PILLAR............................................................. 19
+ADMINISTRATION 2026............................................................................................... 20
+BUDGET 2026 ................................................................................................................. 26
+HUMAN RESOURCES................................................................................................... 37
+
+
+
+
+                                                                 5
+                                        DRAFT ANNUAL WORK PROGRAMME YEAR 2026
+
+
+INTRODUCTION
+The EuroHPC Joint Undertaking (hereinafter “EuroHPC JU” or “JU”), will contribute to the ambition of value creation
+in the Union with the overall mission to develop, deploy, extend and maintain in the Union an integrated world class
+supercomputing, and quantum computing infrastructure and to develop and support a highly competitive and
+innovative High Performance Computing (HPC) ecosystem, extreme scale, energy-efficient, environmentally
+sustainable and highly resilient HPC and data technologies.
+In July 2021, Council Regulation (EU) 2021/1173 (EuroHPC JU Regulation) was adopted, repealing Council Regulation
+(EU) 2018/1488, and provides the basis of the Work Programmes of the Joint Undertaking. In July 2024, Council
+Regulation (EU) 2024/1732 set a new objective which is allow the Joint Undertaking to perform activities in the
+domains of acquiring and operating AI-optimised supercomputers or partitions of supercomputers to enable
+machine learning and training of general purpose AI models and provide SMEs and start-ups with the full range of
+additional activities necessary to develop and support the AI ecosystem.
+In 2026 a Commission proposal to amend the Council Regulation will be adopted and will set another objective which
+will allow the Joint Undertaking to support the establishment of the AI Gigafactories and to reinforce the current
+mandate of the EuroHPC Joint Undertaking on quantum technologies.
+The Annual Work Programme 2026 contains the actions to be implemented in 2026 and the actions such as the AI
+Factory procurements that were agreed in work programme 2025. Calls to be launched in 2026 will be prepared by
+the JU and presented for adoption by the Governing Board by separate Governing Board Decisions. New calls linked
+to the Commission proposals on AI Gigafactories and Quantum technologies will be added, once the new Regulation
+is adopted, later in 2026.
+General Conditions and restrictions:
+For all activities implemented by the EuroHPC JU that are funded from the Horizon Europe (HE) budget, the
+Governing Board may decide to limit in the calls for proposals the eligibility of participants according to Horizon
+Europe Article 22(5).
+For all activities implemented by the EuroHPC JU that are funded from the Digital Europe Programme (DEP) budget,
+the Governing Board may decide to limit in the calls for proposals or procurements the eligibility of participants
+according to Digital Europe Articles 12(6) and 18(4).
+For all activities implemented by the EuroHPC JU that are funded from the Connecting Europe Facility (CEF) budget,
+the Governing Board may decide to limit in the calls for proposals or procurements the eligibility of participants
+according to Connecting Europe Facility Article 11(4). In line with the Defence Omnibus Regulation adopted at the
+end of 2025, CEF Funding will be allocated, in agreement with the Governing Board, to other pillars.
+All actions with Union contribution below 100% are EU Synergy calls. Grants and procurements can be linked with
+another grant funded from any other EU funding programme including the Recovery and Resilience Fund, provided
+that there is no double funding and that such support does not cover the same cost. The grants under both calls will
+be managed as linked actions.
+The Governing Board may decide to allocate a ‘STEP Seal’ to projects that are funded from Horizon Europe or the
+Digital Europe Programme. The STEP seal 2 is an EU quality label awarded to high-quality digital technologies and
+deep tech innovation projects contributing to the STEP objectives.
+
+
+
+2
+    For conditions see the STEP Regulation
+
+
+
+                                                          6
+Restrictions for the protection of European digital infrastructures, communication and information systems, and
+related supply chains:
+The protection of European communication networks has been identified as an important security interest of the
+Union and its Member States 3. In line with the Commission Recommendation on the cybersecurity of 5G networks
+of 2019 4 and the subsequent report on EU coordinated risk assessment of the cybersecurity of 5G networks of2019 5,
+the EU Toolbox on 5G cybersecurity6, the second report on Member States’ progress in implementing the EU toolbox
+on 5G cybersecurity of 2023 7, and the related Communication on the implementation of the 5G cybersecurity
+toolbox of 2023 8, the Commission together with the Member States has worked to jointly identify and assess
+cyberthreats and security risks for 5G networks9. The toolbox also recommends adding country-specific information
+(e.g. threat assessment from national security services, etc.). This work is an essential component of the Security
+Union Strategy and supports the protection of electronic communications networks and other critical
+infrastructures.
+Entities assessed as “high-risk suppliers”, are currently set out in the second report on Member States’ progress in
+implementing the EU toolbox on 5G cybersecurity of 2023 10 and the related Communication on the implementation
+of the 5G cybersecurity toolbox of 2023 11.
+In accordance with art 136 (2) of the Financial Regulation (2024/2509), this Work Programme has identified actions
+that fall under the AI Factories pillar, the Infrastructure pillar or the Connected and Federated pillar that concern
+strategic assets and interests, for which it sets out specific award procedures aimed at ensuring the protection of
+the integrity of digital infrastructure, communication and information systems, and related supply chains.
+This entails the need to avoid the participation of high-risk supplier entities and the use of non-secure equipment
+and other goods, works and/or services in the deployment of key digital infrastructures, communication and
+information systems, and related supply chains to prevent technology transfer and the persistence of dependencies
+in materials, semiconductor components (including processors), computing resources, software tools and
+virtualisation technologies, and to preserve the integrity of the concerned systems, including from a cybersecurity
+perspective.
+In order to protect the concerned strategic assets and interests of the Union or its Member States, it is therefore
+appropriate that the two following additional eligibility criteria apply to the actions listed below and identified in the
+Work Programme as “subject to restrictions for the protection of European digital infrastructures, communication
+and information systems, and related supply chains”:
+        1. Entities that are assessed as high-risk suppliers of mobile network communication equipment (and any
+           entities they own or control) are not eligible to participate in any capacity, including as beneficiaries,
+
+
+
+3
+    European Council conclusions of 1 and 2 October 2020 (EUCO 13/20), point 11; Council Conclusions on the significance of 5G to the European
+            Economy and the need to mitigate security risks linked to 5G, 14517/19.
+4
+    Commission Recommendation (EU) 2019/534 of 26 March 2019 Cybersecurity of 5G networks, L 88/42.
+5
+    NIS Cooperation Group, Report on EU coordinated risk assessment of the cybersecurity of 5G networks, 9 October 2019.
+6
+    NIS Cooperation Group, EU Toolbox on 5G Cybersecurity, 29 January 2020.
+7
+    NIS Cooperation Group, Second report on Member States’ progress in implementing the EU Toolbox on 5G Cybersecurity, June 2023.
+8
+    Communication from the Commission: Implementation of the 5g cybersecurity Toolbox, Brussels, 15.6.2023 C(2023) 4049 final.
+9
+    Within the NIS framework NIS 1 + 2 [Directive - 2022/2555 - EN - EUR-Lex (europa.eu)]
+10
+     NIS Cooperation Group, Second report on Member States’ progress in implementing the EU Toolbox on 5G Cybersecurity, June 2023.
+11
+     Communication from the Commission: Implementation of the 5G cybersecurity Toolbox, Brussels, 15.6.2023 C(2023) 4049 final
+
+
+
+                                                                        7
+         affiliated entities, associated partners, third parties giving in-kind contributions, subcontractors or
+         recipients of financial support to third parties (if any).
+         The assessment is based on the following criteria:
+              o   likelihood of interference from a non-associated third country, for example due to:
+                           the characteristics of the entity’s ownership or governance (e.g. state-owned or
+                            controlled, government/party involvement);
+                           the characteristics of the entity’s business and other conduct (e.g. a strong link to a third
+                            country government);
+                           the characteristics of the respective third country (e.g. legislation or government practices
+                            likely to affect the implementation of the action, including an offensive cyber/intelligence
+                            policy, pressure regarding place of manufacturing or access to information).
+              o   (cyber-)security practices, including throughout the entire supply chain.
+              o   risks identified in relevant assessments of Member States and third countries as well as other EU
+                  institutions, bodies and agencies, if relevant.
+    2. Equipment and other goods, works and/or services related to 5G/6G mobile network communication
+       equipment, and other technologies linked to the evolution of European communication networks must:
+              o   not be subject to security requirements by third country that could affect the implementation of
+                  the action (e.g. technology restrictions, national security classification limiting the use of the
+                  equipment, etc.).
+              o   comply with (cyber-)security guidance issued by the Commission, in particular communications on
+                  the 5G toolbox.
+              o   apply (cyber-)security requirements throughout the life cycle, including the selection and award
+                  procedure and criteria for purchases, the use, and related services, including installation,
+                  upgrading or maintenance;
+              o   ensure (cyber-)security by adequately protecting the availability, authenticity, integrity, and
+                  confidentiality of stored or transmitted or processed data or the functions or services offered by,
+                  or accessible via, that equipment.
+   Exceptions may be requested from the Governing Board and will be assessed on a case-by-case basis, taking into
+   account the criteria provided for in the 5G cybersecurity toolbox, the security risks and availability of alternatives
+   in the context of the action.
+The Governing Board shall agree on the list of concerned actions in this Work programme that fall under the AI
+Factories pillar, the infrastructure pillar or the Connected and Federated pillar and that shall be identified as “subject
+to restrictions for the protection of European digital infrastructures, communication and information systems, and
+related supply chains”.
+Indicators to report against:
+The Joint Undertaking has now been autonomous since 2020. The following Indicators are now well known and have
+been reported in the Annual Activity Reports. By 2031, the JU will track, on an annual basis, the following indicators:
+    •    Number of supercomputers procured
+    •    Number of AI Factories supercomputers procured
+    •    Bi- annual ranking of EuroHPC supercomputers in the TOP 500 and the Green TOP 500
+
+
+                                                            8
+    •     Number of Quantum Computers procured
+    •     Number of projects evaluated by EuroHPC that have been given access to EuroHPC systems
+
+
+OPERATIONS
+The key objective of the EuroHPC JU is to further deploy and provide access in the Union to a world leading service
+and data infrastructure with high-end supercomputers which are indispensable to run the most demanding and
+strategic applications, such as climate change, personalised medicine etc.
+This action builds on the previous infrastructure activities undertaken by the EuroHPC JU since its creation in 2018.
+The Operational section of this Work Programme will be organised using the Pillars of activity as set out in Regulation.
+Furthermore, on 9 July 2024, the Council Regulation (EU) 2024/1732 of 17 June 2024 amending Regulation (EU)
+2021/1173 as regards a EuroHPC initiative for start-ups to boost European leadership in trustworthy artificial
+intelligence came into force. This work programme will now include calls related to this new AI Pillar.
+
+
+Pillars of Action
+
+
+The 2026 Work Programme will follow the different pillars of actions as set out in the Regulation (2021/1173),
+amended by Regulation (2024/1732).
+
+
+
+
+Since most actions are ongoing over more than one year, this work programme will summarise ongoing actions in
+each Pillar (if any) and then in a separate section introduce the Calls to be launched in 2026. Additionally, in 2026,
+EuroHPC JU will launch calls that were committed in 2025.
+
+
+TABLE OF ACTIONS WITH BUDGET ALLOCATION
+
+
+Calls to be launched or financed in 2026
+
+ Pillar              Actions             Program      Type of       EU budget      Total     EU     Total
+                                         me           action/       2026           Contribution
+                                                                                   (EUR)            Budget (EUR)
+                                                      Funding
+                                                      rate
+
+
+
+
+                                                           9
+ AI Factories         Procurements    DEP / CEF        EU 50%       320 Million   Total of         Total of 2,025 Million
+                      and Operational                                             1,013 Million
+                      costs:      AI-                  PS 50%                     until 2027
+                      optimised and
+                      upgraded
+                      EuroHPC
+                      supercomputers
+                      12
+
+
+                      AI     Factory      Horizon      EU 50%       58 Million    Total of         Total of 429 Million
+                      Grants              Europe                                  214.6 Million
+                                                       PS 50%
+                                                                                  between
+                                                                                  2024 and
+                                                                                  2026
+
+                      EuroHPC        AI Horizon        EU 50%       20 Million    Total of 55      Total of 110 Million
+                      Factory           Europe                                    Million
+                      Antennas                         PS 50%                     between
+                                                                                  2025 and
+                                                                                  2026
+
+                      Procurement for     DEP          EU 100%      1.8 Million   1.8 Million      Total of 1.8 Million
+                      Peer Review
+                      Platform
+
+                      Cooperation of      HE           EU 50%       0             Total of 25      Total of 50 Million
+                      AI Factories                                                Million
+                                                       PS 50%                     (2025
+                                                                                  Commitment
+                                                                                  Credits)
+
+ Infrastructure       Procurements of DEP              EU 35%       35 Million    35 Million       Total of 100 Million
+                      Midrange
+                      supercomputers                   PS 65%
+                      (Levente  and                    (CAPEX
+                      Caspir)                          and OPEX)
+
+ Technologies         Enhancing           Horizon      EU 50%       0             48.6 Million     Total of 97.3 Million
+                      competitive         Europe                                  from 2024
+                      European                         PS 50%                                      (committed in 2024)
+                      microprocessor
+                      technology for
+                      HPC
+
+
+
+
+12
+     For information on procurements organised under the first AI Factory cut off, please see relevant section in this
+           Work Programme
+
+
+                                                          10
+ Applications           HPC Centres of Horizon                 EU 50%         22 Million       Total of 60         Total of 120 Million
+                        Excellence and Europe                                                  Million
+                        HPC Lighthouse                         PS 50%                          between
+                        Codes                                                                  2024    and
+                                                                                               2026
+
+
+
+
+ Quantum                Quantum Prize          Horizon         EU 100%        300,000          300,000             Total of 300,000
+ Computing                                     Europe
+
+
+
+
+                        Quantum                Horizon         EU 50%         0                8     Million       Total of 16 Million
+                        Enhanced ML            Europe                                          from 2025
+                                                               PS 50%
+
+
+                        HPC/QC                 Horizon         EU 50%         0                20 Million          Total of 40 Million
+                        Middleware             Europe                                          from 2024
+                                                               PS 50%
+                        technologies
+ International          CSA                    Horizon         100%           0                3 Million           Total of 3 Million
+                        Collaboration          Europe                                          from 2025
+                        HPC with third
+                        countries (e.g.:
+                        Latin America)
+
+
+ Competences            National               DEP             EU 50%         20 Million       20 Million          Total of 40 Million
+ and Skills             Competence
+                        Centres                                PS 50%
+
+                        CSA NCC                DEP             EU 100%        2 Million        2 Million           Total of 2 Million
+                        Coordination
+
+                        EuroHPC                DEP             EU 100%        700,000          700,000             Total of 700,000
+                        Summit 2027
+
+                        User Days 2026         DEP             100%           350,000          350,000             Total of 350,000
+
+
+The 2026 Work Programme and Budget will require re-assessment by the Governing Board, both in terms of activities and of budget, due to
+the adoption of the Council Regulation (EU) 2026/15 of 16 January 2026 amending Regulation (EU) 2021/1173 on establishing the European
+High Performance Computing Joint Undertakingupon and the significant changes foreseen in this amendment and on the Defence Readiness
+Omnibus Regulation adopted by the European Parliament and the Council on 19 December 2025. Therefore, the amendment of the 2026 work
+programme and budget of the EuroHPC JU still includes the projects and budgetary allocations which cannot be clearly identified presently.
+Re-activation of budget credits linked to revised project priorities will be needed to complete the scope of all 2026 work programme,
+incorporating the changes brought up by the adoption of the above EU Council Regulations.
+
+
+
+
+                                                                  11
+AI FACTORIES PILLAR
+
+
+Ongoing activities and calls in 2026:
+EuroHPC JU’s AI Factories strategy will continue to be implemented in 2026. The deployment of the AI Factories and
+services, and AI Antennas, will continue in 2026. See table below:
+                                                                                              Procurement
+ AI Factory / System            Call                     Procurement goal                     Launch date (or
+                                                                                              exp)
+
+ L-AIF (LU) / MeluXina AI       AIF 1st cut-off          AI optimised system                       14/04/2025
+
+ MIMER (SE)                     AIF 1st cut-off          AI optimised supercomputer                23/05/2025
+
+ LUMI-AI (FI)                   AIF 1st cut-off          AI optimised supercomputer                24/05/2025
+
+ BSC-AI (ES) / MN5 Upgrade      AIF 1st cut-off          AI optimised supercomputer                01/06/2025
+
+ HammerHAI (DE)                 AIF 1st cut-off          AI optimised supercomputer                14/04/2025
+
+ IT4LIA (IT)                    AIF 1st cut-off          AI optimised supercomputer                06/10/2025
+
+ BRAIN++ (BG)                   AIF 2nd cut-off          AI optimised supercomputer                      Oct-25
+
+ AI:AT (AT)                     AIF 2nd cut-off          AI optimised supercomputer                      Nov-25
+
+ PIAST AIF (PL)                 AIF 2nd cut-off          AI optimised supercomputer                      Nov-25
+
+ SLAIF (SL)                     AIF 2nd cut-off          AI optimised supercomputer                      Oct-25
+
+ CZAIF (CZ)                     AIF 3rd cut-off          AI optimised supercomputer                    Q2 2026
+
+ 1HealthAI (ES)                 AIF 3rd cut-off          AI optimised supercomputer                    Q2 2026
+
+ GAIA (PL)                      AIF 3rd cut-off          AI optimised supercomputer                    Q2 2026
+
+ ROAI (RO)                      AIF 3rd cut-off          AI optimised supercomputer                    Q2 2026
+
+ LitAI (LT)                     AIF 3rd cut-off          AI optimised supercomputer                    Q2 2026
+
+ NLAIF (NL)                     AIF 3rd cut-off          AI optimised supercomputer                    Q2 2026
+
+
+For information on procurement procedures and budget, please check relevant GB decisions 70 /2024 and 07/2025;
+and 46/2025
+
+
+
+                                                       12
+INFRASTRUCTURE PILLAR
+
+
+Ongoing activities
+EuroHPC JU’s Infrastructure strategy will continue to be implemented in 2026. The following systems will be
+procured in 2026:
+    •   The Greek mid-range supercomputer Daedalus will be installed in 2026.
+    •   The Lisa/Leonardo upgrade is being procured and will be inaugurated in 2026.
+    •   Procurement of two additional quantum computers in the Netherlands and Luxembourg will begin in 2026.
+    •   Procurements for the Levente and CASPiR Mid-Range systems will be launched in 2026
+    •   The EuroHPC JU second exascale supercomputer, Alice Recoque, to be in France, will be operational in2027.
+    •   The Arrhenius mid-range supercomputer, based in Sweden, will be operational in 2026.
+    •   EuroHPC JU will update its access procedures for users of EuroHPC systems in line with the amended access
+        policy adopted in 2026 to include quantum computing.
+
+
+Ongoing Procurements of exascale, quantum mid-range and industrial systems:
+
+
+                                                                                    Expected
+                                                                                                       Expected Contract
+ AI Factory / System        Call                  Procurement goal                  Procurement
+                                                                                                       date
+                                                                                    Launch date
+                                                  General purpose
+ LEVENTE (HU)               Mid-range 2021        supercomputer with emphasis       2026               Q2 2026
+                                                  on AI applications
+                                                  General purpose
+                                                  supercomputer able to support
+ CASPIr (IE)                Mid-range 2021                                          2026               Q2 2026
+                                                  traditional scientific and AI
+                                                  applications
+                                                  Exascale level supercomputer
+ Alice Recoque (FR)         Exascale 2022         able to support traditional       09/09/2024         Q4 2025
+                                                  scientific and AI applications
+                            Call for an
+ INNOVATE (IT)                                    Industrial level supercomputer    Nov-25             Q2 2026
+                            Industrial System
+
+
+For information on procurement procedure and budget, please check relevant GB decisions
+
+
+Relaunch of Procurement for Peer Review Platform
+Objective:
+To date, EuroHPC JU has procured nine supercomputers hosted and operated by respective Hosting Entities:
+    • MeluXina, hosted by LuxProvide in Bissen, Luxembourg
+    • Vega, hosted by IZUM in Maribor, Slovenia
+    • Karolina, hosted by IT4Innovations in Ostrava, Czech Republic
+    • Discoverer, hosted by the consortium Petascale Supercomputer Bulgaria in Sofia, Bulgaria
+
+                                                      13
+    •   Deucalion, hosted by MACC in Minho, Portugal
+    •   LUMI, hosted by CSC in Kajaani, Finland
+    •   Leonardo, hosted by CINECA in Bologna, Italy and
+    •   MareNostrum 5 (MN5), hosted by BSC in Barcelona, Spain
+    •   Jupiter, hosted at JRZ in Germany
+EuroHPC JU implements an international peer-review process for the distribution of the European Union’s share of
+the access time to the above-mentioned supercomputers (hereinafter, “Peer-Review Process”). This is a process that
+ensures open, fair, and unbiased access to EuroHPC Supercomputers. This Peer-Review Process is also applicable
+to future EuroHPC supercomputers that will become operational in the coming years.
+EuroHPC JU has relied until now on the peer-review platform that has been developed and maintained by the
+Partnership for Advanced Computing in Europe (hereinafter, ‘PRACE’). Currently this platform hosts all data
+regarding EuroHPC’s Access calls during the past two years. As this platform has been developed to support the
+specific peer-review process implemented by PRACE, EuroHPC JU wishes to procure and evolve its own private
+platform, tailor-made for the requirements, the specific processes, and peer-review workflows implemented for the
+Joint Undertaking.
+In particular, this procurement will:
+    •    Procure the license of an existing, operational peer-review platform software.
+    •    Deploy an instance of the platform to be operationally supported by the contractor for the period of the
+         procurement contract.
+    •    Migrate data from the existing PRACE portal to the new instance, ensuring service continuation and
+         undisrupted execution of the peer-review processes.
+    •    Evolve the platform code to match its functionality with the requirements of the EuroHPC processes
+         especially in regard to new requirements stemming from HPC applications domains like Generative AI,
+         Machine Learning etc.
+    •    Procure the necessary services for hosting and operational support of the service.
+    •    Ensure support and maintenance services based on specific SLAs that will ensure quick resolution of
+         operational issues, bug fixes and implementation of new features, following the evolution of the EuroHPC
+         peer-review processes as defined in the current and future versions of the Access Policy.
+Nature of the Procedure:
+The subject of this call for tenders is “Development, Hosting and Support of the EuroHPC JU Access Calls peer-review
+platform”.
+
+    •   Legal basis:
+This call for tenders is governed by the provisions of the EU Financial Regulation.
+EuroHPC JU will award the contract resulting from this call for tenders through an open procedure pursuant to Article
+164(1) (a) of the EU Financial Regulation. Period of execution of the tasks:
+The contract will last a period of 36 months with the possibility of being renewed twice for an additional period of
+12 months per renewable. The maximum contract duration including the renewables shall be no longer than 60
+months.
+
+    •   Price and Terms of Payment
+The maximum price payable under this contract is set at EUR 1.8 Million.
+The first contract with a duration of three years will have a maximum price of EUR 1.2 Million to be paid as follows:
+
+
+                                                        14
+   •   EUR 600,000 for the first year of the contract. Payment covers software licence, system deployment, data
+       migration, operational costs, support and evolution of the software for this year.
+   •   EUR 300,000 for the second year of the contract, covering operational costs, support and evolution of the
+       software for this year.
+   •   EUR 300,000 for the third year of the contract, covering operational costs, support and evolution of the
+       software for this year.
+   •   In case EuroHPC wishes to renew the contract the price is payable as follows:
+   •   EUR 300,000 for each year of contract renewal, up to two years, covering operational costs, support and
+       evolution of the software
+SPECIFIC CONDITIONS FOR THE PROCUREMENT OF THE “DEVELOPMENT, HOSTING AND SUPPORT OF THE
+EUROHPC JU ACCESS CALLS PEER-REVIEW PLATFORM” (PROCUREMENT 2024)
+
+Expected EuroHPC JU contribution per project              The EuroHPC JU estimates that an EU contribution of
+                                                          EUR 1.8 Million would allow for this procurement
+
+Indicative budget                                         The total indicative budget for the EU contributions to
+                                                          the topic is up to EUR 1.8 Million from the Digital
+                                                          Europe Programme
+
+Type of Action                                            Procurement
+
+Eligibility conditions                                    The eligibility conditions are those established in EU
+                                                          Financial Regulation and Regulation 2021/1173
+
+
+
+
+                                                     15
+CONNECTED AND FEDERATED SUPERCOMPUTERS PILLAR
+
+
+Ongoing activities:
+The procurement on Federating Supercomputers services has been completed and deployed. The Hyperconnectivity
+procurement and services will be fully deployed in 2026.
+
+
+TECHNOLOGY PILLAR
+
+
+Calls in 2026
+Enhancing competitive European microprocessor technology for HPC
+
+(This call was originally placed in Work Programme 2024.)
+
+The support for a sustainable and competitive exascale HPC ecosystem in Europe requires further action on the
+technology supply to develop extreme scale, power-efficient and highly resilient HPC and data technologies,
+contributing to the European digital autonomy and independent access to critical technology. This action should
+ensure complementarity to the Framework Partnership Agreement (FPA) for developing a large-scale European
+initiative for High Performance Computing (HPC) ecosystem based on RISC-V.
+
+Proposals should be based on worldwide state-of-the-art processor developments which are a credible alternative
+to existing non-EU solutions for processors (and accelerators). Proposals are expected to be industry driven and
+deliver by the end of the project competitive solutions/systems proven in operational environments.
+
+The objective is to provide scalable and customisable high-performance multi-core and multi-cluster processors
+implementations delivering competitive power-performance-area metrics. Expected work should build and rely on
+existing EU achievements and initiatives like for example the European Processor Initiative. The proposed action
+should cover the design and testing of and development of a high-end processors and integration in pilot systems in
+view of their roll-out, uptake and use in world-class competitive supercomputers.
+
+The proposed work should target KPIs that will outperform non-EU solutions. A key aspect is to ensure that all the
+IP necessary to produce the solutions remains in the EU, effectively creating an independent European source of
+critical technology.
+
+
+
+Indicative Budget:
+
+An indicative budget will be allocated from the Horizon Europe of EUR 48.6 Million
+An EU contribution of EUR 48.6 Million (50% of total funding) will be matched by a PS contribution of EUR 48.6
+Million (50% of total funding).
+
+ Specific conditions
+
+ Expected EuroHPC      The EuroHPC JU estimates that an EU contribution of 48.6 Million matched by a MS
+ JU contribution       contribution of EUR 48.6 Million which was allocated in WP and Budget 2024
+ per project
+
+
+
+
+                                                       16
+ Indicative budget     The total indicative EU budget for the topic is EUR 48.6 Million. The total contribution will
+                       be EUR 97.3 Million.
+
+ Type of Action        Grant, Horizon Europe.
+
+ Eligibility           In accordance with article 22.5 of the Horizon Europe Programme, and in order to achieve
+ conditions            the expected outcomes, and safeguard the Union’s strategic assets, interests, autonomy,
+                       and security, it is important to avoid a situation of technological dependency on a non-EU
+                       source, in a global context that requires the EU to take action to build on its strengths, and
+                       to carefully assess and address any strategic weaknesses, vulnerabilities and high-risk
+                       dependencies which put at risk the attainment of its ambitions. Therefore, participation is
+                       limited to legal entities established in Member States that are members of the EuroHPC
+                       Joint Undertaking or Participating States Norway and Iceland. Proposals including entities
+                       established in countries outside the scope specified in the call/topic/action will be
+                       ineligible.
+
+
+
+
+APPLICATIONS PILLAR
+
+
+Ongoing Activities:
+The Quantum Grand Challenge will be evaluated on 2026 and the Commission will launch the second phase of the
+Grand Challenge in partnership with the European Investment Bank (EIB).
+The European Quantum Excellence Centres (QECs) in applications for science and industry, were launched in 2023,
+with the evaluations taking place in 2024, and will be operational between 2025 and 2028.
+The EuroHPC Inducement Prize for Quantum Computing and Simulation Applications, which appears in Work
+Programme 2023 will be launched in 2026, once the EuroHPC Quantum Computers are operational.
+The Call on HPC Centres of Excellence and HPC Lighthouse Codes (RIA) which was launched in 2025 and will be
+evaluated in 2026.
+QUANTUM COMPUTING
+
+EuroHPC Inducement Prize for Quantum Computing and Simulation Applications
+In its Communication “2030 Digital Compass: the European way for the Digital Decade” (COM(2021) 118 final), the
+Commission has set 2025 as the target date by which the EU should have its first computer with quantum
+acceleration, paving the way for being at the cutting edge of quantum capabilities by 2030. With these goals in mind,
+and with quantum computers becoming available in the EuroHPC supercomputing infrastructure for
+experimentation and testing, a dedicated effort is now needed to accelerate the discovery of the applications making
+the case for a quantum computing architecture, rather than a classical HPC or other classical parallel computing
+architecture, for certain use cases.
+With this prize the EU intends to incentivise young researchers, inventors and entrepreneurs to develop an
+application demonstrating a path towards quantum advantage, addressing a concrete problem. The call will identify
+specific challenge(s) to be solved by a quantum computer, possibly ranked by difficulty.
+Scope:
+
+
+
+                                                        17
+Participants will first develop and implement in a EuroHPC supercomputer the solution to the specific challenge to
+be solved. This will constitute the reference benchmark to assess the quantum advantage. Then the participants will
+develop the quantum application on a EuroHPC quantum computer and demonstrate the validity of the results.
+The call will be implemented in two stages: In a first step, applicants will be selected on the basis of a reference
+implementation, the anticipated quantum advantage, potential impact and other criteria. Successful applicants will
+be awarded access to EuroHPC quantum computers to develop and verify the proposed implementation. The prize
+will subsequently be awarded in a second selection process and after independent validation of the reported results.
+Participants should be citizens of any of the EuroHPC Participating States and perform their work in any of the
+Participating States. The prize will be granted to individuals, not to institutions or companies, and the results will be
+made available as open source / public domain.
+Expected outcomes:
+In principle, the solutions shall:
+    •    Solve a concrete computing challenge.
+    •    Provide a practical quantum application.
+    •    Contribute to the benchmarking of quantum computers and simulators for practical applications.
+Available budget
+The prize budget is 300 000 EUR (indicative). The first three ranked solutions will share the prize, with amounts
+depending on the challenge addressed. A Call may be agreed by the Governing Board in 2023.
+
+
+
+
+COMPETENCES AND SKILLS PILLAR
+
+
+Ongoing activities:
+In 2026, EuroHPC JU will evaluate the third National Competence for High Performance Computing call and the
+associated CSA which was launched in 2025.
+In 2026, the renewed EuroHPC Masters call will begin a new phase in the development of a training programme at
+Master’s level.
+
+
+
+
+                                                          18
+INTERNATIONAL COOPERATION PILLAR
+
+
+The EuroHPC JU Regulation gives a mandate to EuroHPC JU to implement cooperation and collaboration with third
+countries advancing work on HPC applications in domains of common interest. This includes facilitating access for
+researchers to EuroHPC JU resources and the co-development of HPC applications. EuroHPC JU will align its activities
+with the European Commission strategy on EU Digital Partnerships in order advance cooperation on digital issues
+with like-minded third countries.
+Ongoing Activities
+        •    In 2022 EuroHPC JU launched the call on collaboration on HPC with Japan.
+        •    In 2023, EuroHPC JU launched a call for collaboration on HPC with India.
+        •    In 2024, EuroHPC JU launched a call on collaboration on Quantum with Japan.
+        •    In 2025, EuroHPC JU launched a call on the International Collaboration on AI Factories and HPC-AI.
+        •    In 2025, EuroHPC JU launched a call to support the EuroHPC International Summer School
+        •    In 2026, EuroHPC JU will launch a call on collaboration with Latin America. This call was postponedfrom
+             2025. The JU also signed a Contribution Agreement with the European Commission to provide scientific
+             support to a named beneficiary project coordinated by Barcelona Supercomputing Centre on
+             deployment of HPC cooperation with Latin America and Caribbean stakeholders.
+
+
+
+
+                                                        19
+ADMINISTRATION 2026
+
+Communication and stakeholder engagement
+
+In 2026, EuroHPC JU will continue disseminating the results of EU funded HPC activities implemented by the JU.
+
+
+    •   Online Dissemination of EuroHPC JU Activities and Opportunities
+In 2026, EuroHPC JU will continue upgrading its online presence thanks to an improved website. The website acts as
+a single gateway to information on EuroHPC JU activities, calls, opportunities and to request access EuroHPC
+supercomputers. It will also add features to support EuroHPC JU public and private members to provide funding
+information.
+    •   Organisation of workshops to support and promote operational EuroHPC JU activities
+EuroHPC JU will organise a number of workshops to engage with stakeholders in the HPC, AI and Quantum
+communities to promote operational activities. It will continue to promote the newly created AI Factories and AI
+Factory Antennas and attend conferences such as Web Summit to promote training and access to startups and other
+private sector users.
+EuroHPC JU will host regular monthly online and in-person meetings of the EuroHPC Hosting Entities. Up to two in
+person meetings may take place and be hosted, with support from the JU, in a Hosting Entity.
+EuroHPC JU will fund travel and an accommodation allowance (one or two nights per meeting per expert) for up to
+two in person RIAG and INFRAG meetings in 2025 in Luxembourg, Brussels and/or during the annual EuroHPC
+Summit or the annual User Days meeting.
+EuroHPC JU will fund travel and an accommodation allowance (one or two nights per meeting per expert) for one in
+person meetings of the User Forum Coordination Group and one User Forum meeting in 2026 in Luxembourg,
+Brussels and/or during the annual EuroHPC Summit or the annual User Days meeting.
+
+
+    •   EuroHPC Summit 2026
+The EuroHPC Summit 2026 will take place in Cyprus on 10-12 March 2026, during the Cypriot EU Presidency. The
+organisation of this event started in 2025 and will base itself on the best practice and experience of past EuroHPC
+Summits. An estimated budget of EUR 700,000 has been allocated from DEP operational activities in the 2025 WP.
+The event will gather key European HPC stakeholders, from providers to scientific and industrial users, to policy
+makers. As in previous years, a particular attention will be given to the students of the EUMaster4HPC, the newly
+deployed HPC, AI Factory/Antenna and Quantum infrastructure and to the R&I projects of the JU.
+The Summit will be an important moment to showcase the latest achievements and opportunities in the European
+supercomputing ecosystem, and to discuss and reflect on the current and future challenges in HPC, quantum
+computing and AI. The event will also provide a great opportunity for attendees to network and connect with
+European HPC, quantum and AI communities.
+    •   EuroHPC Summit 2027
+The EuroHPC Summit 2027 will be organised, during the Lithuanian EU Presidency. A budget of EUR 700,000 will be
+allocated from DEP operational activities, to be committed already in 2026.
+             o   User Days 2026
+
+
+                                                       20
+Following the successful User Days event organised in 2023, 2024 and 2025, User Days 2026 will be organised in
+September 2026 in Ireland and will be hosted by the Irish Presidency in order to disseminate results of projects that
+have had access to EuroHPC JU systems. A budget of EUR 350,000 will be allocated from DEP operational activities.
+
+
+    •    Other Conferences in 2026
+
+             o    SCA/HPAC Asia 2026
+EuroHPC JU will be present for the first time at this major non-European conference. It will take place in January
+2026 in Osaka, Japan. It will be an opportunity for EuroHPC JU to showcase its international work in the field of HPC
+applications and AI/HPC. Budget will be allocated from the JU’s administrative title.
+             o    ISC High Performance 2026
+The EuroHPC JU will participate again in the event ISC 2026 as exhibitor. It will also support the ISC organisers to
+promote TOP 500 list communication activities. The event will take place in June 2026 in Hamburg, Germany. ISC is
+the largest forum in Europe for high performance computing, high performance data analytics and AI/machine
+learning and brings together vendors, public institutions, and startups. It is also one of the two moments in the year
+where the TOP 500 and Top Green 500 ranking lists to benchmark HPC systems are communicated to the HPC
+community.
+The event is a great opportunity for the EuroHPC JU to showcase AI Factories and Antennas, Quantum and HPC
+supercomputers and R&I projects. ISC 2026 is also critical for the JU to consolidate its public image while increasing
+its network and its European user base. Budget will be allocated from the JU’s administrative title.
+
+
+             o    Supercomputing Conference (SC26)
+EuroHPC JU aims to promote its activities and achievements at SC26, the largest annual international HPC fora. SC26
+will take place in the United States in November 2026. Should the EuroHPC JU participate as an exhibitor, budget
+will be allocated from the administrative title.
+
+
+    •    Web Summit 2026
+EuroHPC JU will participate in Web Summit in Lisbon in November 2026 to promote AI Factory services and access
+to European Start-Up and Scale-Ups communities who need AI compute power. Should the EuroHPC JU participate
+as an exhibitor, budget will be allocated from the administrative title.
+
+
+Other Communication activities
+EuroHPC JU will also ensure the following activities:
+    •    Regular in-person meetings between key EuroHPC stakeholders (Governing Board, RIAG, INFRAG, User
+         Forum Coordination Group (UFCG), User Forum, AI Factories and Antennas, the Hosting Entities, R&I
+         partners) to ensure efficient and coordinated collaboration, develop synergies and reach potential new
+         EuroHPC users.
+    •    Inauguration of new supercomputers and Quantum Computers.
+    •    Inauguration of ‘AI Factories’ and ‘AI Antennas’.
+
+
+
+
+                                                         21
+    •    Interactive publications of EuroHPC JU reports and studies such as the Annual Activity Report, the User Days
+         Report and Book of Proceedings to promote the impact of EuroHPC Activities
+    •    Online webinars are delivered several times in the year to ensure regular communication with new users
+         and audiences on EuroHPC JU services.
+
+
+Legal and Internal Control
+EuroHPC JU is dependent on excellent legal support in order to do its work. It will procure, where necessary, external
+legal counsel to support it in implementing its operational activities. Furthermore, Internal Control activities remain
+a priority.
+
+
+Strategy and plans for the organisational management and internal control systems
+The Internal Control Principles as adopted by the EuroHPC JU Governing Board remain applicable for the Joint
+Undertaking. The JU Internal Control Strategy was adopted in 2023 and is fully implemented. Specific controls and
+the related monitoring indicators are regularly revised and have been adapted in the last years where necessary to
+the JU’s work environment. The continuous self-assessment by the staff and the management has been performed
+since 2023 and will continue in 2026, focussing on the new tasks, processes and related risks. The risk management
+system is in place and implemented according to the adopted guidelines. Risks are identified, continuously
+monitored and mitigation measures are applied where necessary. This approach will continue in 2026.
+In the frame of organisational continuous development and profiting of the recent EuroHPC JU re-organisation, the
+quality management will continue to be improved by implementing results from internal control assessments and a
+staff survey performed in 2024. The objective of the quality management is to ensure efficiency in EuroHPC JU
+activities and a well-functioning internal control system, enabling adequate monitoring of objectives and
+achievements.
+
+
+Financial procedures
+The financial procedures and the workflows in place follow the financial rules, the general control framework
+applicable in the Commission and the various funding programmes’ rules and guidance.
+Monitoring arrangements, including through the Union representation in the Governing Board, as well as reporting
+arrangements, will ensure that the JU can meet the accountability requirements both to the European Commission,
+and to the Budgetary Authority.
+With regard to ICT tools applied to support its financial procedures, since its autonomy in 2020, as from 1 January
+2026, the JU has transitioned towards the new accounting and financial European Commission tool SUMMA, which
+has replaced ABAC.
+In grant management, reporting and validation of costs for H2020 and Horizon Europe grants are done via the
+Commission IT tools (SyGMa and COMPASS). Experts reports and validation of costs are supported by the EC IT tools
+(EMI/EPS and COMPASS). For the management of business trips, the JU uses the corporate tool MIPS, functionally
+connected to ABAC.
+
+
+Ex-ante and ex-post controls
+In 2024 EuroHPC JU adopted and implemented the Control Strategy for EU-funded programmes 2024-2033, in order
+to set up an efficient and effective control system, applying a balanced and integrated composition of ex—ante and
+
+                                                         22
+ex-post controls, regularly revised to ensure an adequate coverage across activities and to endorse the declaration
+of assurance of the Executive Director in the Consolidated Annual Activity Report (CAAR).
+
+
+Ex-ante controls:
+Ex-ante controls are essential to prevent errors and irregularities before the authorisation of operations, to mitigate
+the risks of non-achievement of the objective and safeguard the EU and Participating States budget. An ex-ante
+control can take the form of checking grant agreements, initiating, checking and verifying invoices and cost claims,
+carrying out desk reviews (performed by EuroHPC JU project, finance and legal officers); mid-term reviews carried
+out by external experts and ad-hoc technical reviews (when deemed necessary).
+During 2026, the Administration and Finance Unit and the operational units will continue to work closely together
+in their day-to-day activities of initiation, verification and validation of invoices and cost claims, creation of
+commitments, recovery orders, validation of financial and technical reports and following up on other financial and
+administrative aspects of the projects. Ex-ante controls will follow a risk-based monitoring approach, which will
+contribute to further reducing the risk of failing projects and/or loss of funding in the final stage of the EuroHPC JU
+programme.
+These activities will be conducted in a timely manner that will be monitored through the defined set of KPIs the time
+to pay, the budget implementation and work programme execution.
+Ex-post controls
+The Ex-post audit process represents a significant element of the financial lifecycle of the EuroHPC JU. Ex-post
+controls are defined as the controls executed to verify financial and operational aspects of finalised budgetary
+transactions in accordance with Article 22 of the JU Financial Rules. The main objectives of the ex-post audits
+performed on EuroHPC JU participants are:
+    •    To ensure the legality and regularity of the validation of cost claims performed by the EuroHPC JU’s
+         management.
+    •    To provide an adequate indication on the effectiveness of the related ex-ante controls.
+    •    To provide the basis for corrective and recovery activities, if necessary
+For EuroHPC JU grant projects, the audits take place in accordance with the corporate H2020, HE and DEP ex-post
+audit strategy. For EuroHPC JU projects funded under the H2020 and the HE programmes, ex-post audits are carried
+out since 2022 by the Common Audit Service of the European Commission, and as such will continue in 2026. For
+projects funded under the DEP programme, ex-post audits started only in 2025, and they are carried out centrally
+by the Commission’s Executive Agency HADEA. As with former years, the related audit results, contribute to the
+Executive Director declaration of assurance in the 2026 CAAR.
+The control objective of the JU is to ensure, that the error rate and the residual error rate, which represents the level
+of error in payments made before and after corrective measures, does not exceed 2% of the total expense incurred
+since the beginning of the programmes implemented by EuroHPC JU.
+In 2026, as with former years, focus will be put on the following:
+    •    In cooperation with CAS, launch of H2020 and Horizon Europe audits (based on analytical risk-assessment
+         profile review of the beneficiaries.
+    •    In cooperation with CAS, and in line with CAS Working Arrangements, ensure monitoring of timely
+         completion of the audits.
+    •    In cooperation with the CAS, implement the results of the ex-post audits on its beneficiaries.
+    •    Provide adequate reporting through the budget discharge process.
+
+
+                                                          23
+As regards with the Horizon Europe (HE) programme, a new version of the Control Strategy for Horizon Europe was
+adopted in September 2023. The HE Control Strategy is characterised by a risk-based approach and details how the
+HE controls system will maintain a balance between economy, effectiveness and efficiency in the achievement of
+the HE programme goals.
+
+
+Antifraud Strategy
+The Governing Board of EuroHPC JU adopted the first Antifraud Strategy in 2023, covering the period 2023-2025.
+The JU antifraud strategy is aligned with the global Antifraud Strategy (AFS) of the Commission and the Common
+Anti-Fraud Strategy in the Research & Innovation Family (RAFS). In 2026, the new JU antifraud strategy will be
+adopted for the period 2026-2028, in line with guidance provided by the European Commission (DG R&I and OLAF).
+EuroHPC JU continuously carries out fraud risk assessment, selection and implementation of mitigation measures at
+all steps of the lifecycle of JU’s projects.
+As part of the HE Control Strategy, the Commission has establishing guidelines for risk based ex-ante controls in
+grant management, which include specific guidance and measures for preventing and detecting fraud and
+irregularities, applicable also for the EuroHPC JU. In addition, the JU applies the Commission HE ex-ante anti-fraud
+checks. The related IT tools, for instance, for detecting plagiarism and double funding in H2020 and HE projects
+continue to be used by the EuroHPC JU.
+For the prevention and detection of potential conflicts of interest, the EuroHPC JU continues to apply the multiple
+existing processes concerning e.g. the Members of the EuroHPC JU’s Governing Board, experts of evaluation
+procedures, panels for procurement and recruitments.
+An overview of the EuroHPC JU Antifraud Strategy and related documents, including the guidance for whistle
+blowers, is provided on the EuroHPC JU website with direct links to OLAF. The section will be updated with new
+information pertaining to the HE Control Strategy, where necessary.
+
+
+Audits
+European Court of Auditors (ECA)
+As regards European Court of Auditors (ECA) audits, in 2026 the EuroHPC JU will continue to:
+
+    •    Liaise with the independent auditor to audit EuroHPC JU accounts for 2025 as required by the Financial
+         Rules of the EuroHPC JU.
+    •    Follow up and implement any recommendation made in the previous ECA reports on the EuroHPC JU annual
+         accounts.
+    •    Provide the necessary information and support for ECA audit in 2025 and 2026 accounts;
+    •    Assist and support ECA in their new horizontal audit for the JUs for 2026 (topic is still to be announced);
+    •    Support the ECA team in their field or remote missions for EuroHPC JU projects selected (on a sample basis)
+         for an ex-post financial review, including follow-up with EuroHPC JU beneficiaries and with the CAS.
+Internal audit service (IAS) of the Commission
+Internal audits are carried out by the Internal Audit Service (IAS) of the European Commission in liaison with Internal
+Control and Audit Manager. For all internal audit related issues, the EuroHPC JU relies on the assurance provided by
+the Internal Audit Service of the Commission and will no longer conduct internal audits.
+The focus in 2026 will be to:
+
+
+
+
+                                                         24
+    •   Ensure that the agreed action plans regarding the past audits are properly and timely implemented by the
+        Joint Undertaking and provide assistance to the IAS in the follow up procedure.
+        Provide input and assistance to the IAS in establishing the Strategic Internal Audit Plan for next years and
+        carrying out new audits.
+Corporate IT and Office activities
+EuroHPC JU will continue to benefit from the shared IT services, provided on the basis of the Framework Contract
+signed between the Joint Undertakings and the framework contractor. The JU will also cooperate with the network
+of JUs in sharing expertise between IT JU professionals in the context of the back-office arrangement, mainly in the
+following areas: Inter-JU IT governance, Management of ICT tools, services and contracts EC applications, tools and
+services, EC FWCs Other tools and services (TBC), and Security and compliance management.
+Aligned with the maturity of the organisation, an assessment of corporate IT needs will be performed, together with
+a revised IT strategy, during 2026.
+Following the entry into force of the Cybersecurity Regulation, laying down measures for a high common level of
+cybersecurity at the institutions, bodies, offices and agencies of the Union, which entered into force on 7 January
+2024, the JU will take measures in collaboration with other JUs, to comply with the requirements imposed by the
+regulation.
+The JU will also work towards optimising the office space to make sure it caters for the needs of a fully staffed JU.
+Finance, audit and budgetary discharge
+The 2026 budget structure remains unchanged, compared to the existing structure previously approved in 2025 by
+the Governing Board.
+
+
+
+
+                                                        25
+BUDGET 2026
+
+1. Revenue
+
+The 2026 budget presented below includes revenues allocated under Horizon 2020 and the Multi-Annual
+Programmes 2021-2027 which are Digital Europe Programme, Horizon Europe and Connected Europe Facility.
+The revenue commitment appropriations include new 2026 budget credits for a total amount of EUR 602 Million
+including EUR 149 Million of Participating States contributions. In addition, it is proposed to reactivate budget credits
+from past years in 2026 for a total amount of EUR 29.9 Million (CEF). The total revenue budget of the JU in 2026
+budget, is EUR 642 Million.
+In this budget 2026, the UK contribution to the JU for the Horizon Europe activities is included (EUR 46Million).
+Table 1 Revenue Commitment Appropriations
+                                                                                                                           2026
+                                                                                       Curre nt Budge t
+                                                Exe cute d Budge t    Exe cute d                                                   Propose d Budge t
+               REVENUE (EUR)                                                            2026 (VO BU +     VO BU       REACT
+                                                      2024           Budge t 2025                                                  (VO BU + REACT
+                                                                                       REACT cre dits)    Cre dits    Cre dits
+                                                                                                                                       cre dits)
+1. Fees and Charges
+2. EU Contribution with EFTA included                 623,398,655     712,461,300           463,935,678         -     29,227,917         29,227,917
+of which Regulation (EU) 2021/1173
+                                                        3,447,160          9,557,690         13,070,000                                          -
+Administrative (Title 1 and Title 2)
+of which old Regulation (EU) 2018/1488
+                                                        2,279,982                -                  -                                            -
+Administrative (Title 1 and Title 2)
+of which Regulation (EU) 2021/1173
+                                                      617,652,201     702,630,234           450,765,678               29,227,917         29,227,917
+Operations (Title 3)
+of which old Regulation (EU) 2018/1488
+                                                          19,312            273,376             100,000                      -                   -
+Operations (Title 3)
+3. Third Country Contribution                                 -               -                     -                                            -
+4. Other Contributions                                270,850,000     375,309,162           148,704,300         -            -                   -
+4.1 Participating S tates                             270,850,000     375,309,162           148,704,300         -            -                   -
+Contribution to the procurement MN5,
+                                                              -                  -                  -                                            -
+Leonardo & Lumi
+
+PT contribution to procurement of petascale                   -                  -                  -                                            -
+
+ Contribution to the call of the high-end
+                                                      270,850,000                -                  -                                            -
+(exascale) supercomputers
+ Contribution to the call of the
+                                                                          18,309,162                -                                            -
+quantum/upgrade computers - RFF Funds
+ Contribution to the call of the quantum
+                                                                                                    -                                            -
+computers
+ Contribution to the call of the AI-optimised
+                                                                      357,000,000           148,704,300                                          -
+or upgraded supercomputer
+4.2 Private Members                                                              -                  -                                            -
+
+4.3 Miscellaneous Revenues                                    -                  -                  -           -            -                   -
+
+of which Administrative (Title 1 and Title 2)    PM                  PM                PM                 PM         PM                         PM
+
+of which Regulation (EU) 2021/1173
+                                                 PM                 PM                 PM                 PM         PM                         PM
+Operations (Title 3)
+of which old Regulation (EU) 2018/1488
+                                                              -                -                    -                                            -
+Operations (Title 3)
+Total REVENUE                                       894,248,655      1,087,770,462          612,639,978         -     29,227,917         29,227,917
+Contribution Agreements (Title 4) R0                                                                                                      3,000,000
+Note: Reactivation of the unused appropriations from the previous years
+
+
+
+
+                                                                            26
+Table 2 Revenue Payment Appropriations
+                                                                                                                        2026
+
+                                                                                     Curre nt Budge t
+                                                Exe cute d Budge t    Exe cute d                                                Propose d Budge t
+               REVENUE (EUR)                                                          2026 (VO BU +     VO BU      REACT
+                                                      2024           Budge t 2025                                               (VO BU + REACT
+                                                                                     REACT cre dits)    Cre dits   Cre dits
+                                                                                                                                    cre dits)
+
+1. Fees and Charges
+2. EU Contribution with EFTA included               566,961,110       395,318,813         965,674,513         -    29,227,917         29,227,917
+of which Regulation (EU) 2021/1173
+                                                       8,092,878         9,432,271         13,070,000         -           -                   -
+Administrative (Title 1 and Title 2)
+of which old Regulation (EU) 2018/1488
+                                                       2,035,108               -                  -                                           -
+Administrative (Title 1 and Title 2)
+of which Regulation (EU) 2021/1173
+                                                    456,344,323       349,579,980         907,064,611              29,227,917         29,227,917
+Operations (Title 3)
+of which old Regulation (EU) 2018/1488
+                                                    100,488,802         36,306,563         45,539,902                                         -
+Operations (Title 3)
+3. Third Country Contribution                                -                 -                  -                                           -
+of which EEA/EFTA                                                              -                  -                                           -
+supplementing Title 1 & 2                                                      -                  -                                           -
+supplementing Title 3                                                          -                  -                                           -
+of which Non-EEA                                                               -                  -                                           -
+4. Other Contributions                              152,385,387         26,211,327         98,735,809         -           -                   -
+4.1 Participating S tates                           152,140,159         26,211,327         98,735,809         -           -                   -
+Contribution to the procurement MN5,
+                                                     79,176,821          2,183,617         23,682,305                                         -
+Leonardo & Lumi
+
+PT contribution to procurement of petascale            1,791,701                                  -                                           -
+ Contribution to the call of the high-end
+                                                     37,130,136         24,027,710         53,525,374                                         -
+(exascale) supercomputers
+ Contribution to the call of the
+                                                                                           15,498,031                                         -
+quantum/upgrade computers - RFF Funds
+ Contribution to the call of the quantum
+                                                     34,041,500                             6,030,100                                         -
+computers
+ Contribution to the call of the AI-optimised
+                                                                                                  -                                           -
+or upgraded supercomputer
+ 4.2 Private Members                                         -                 -
+ 4.3 Miscellaneous Revenues                              245,228               -                  -           -           -                   -
+of which Administrative (Title 1 and Title 2)            235,000              PM                  PM         PM          PM                  PM
+of which Regulation (EU) 2021/1173
+                                                             PM                PM                 PM         PM          PM                  PM
+Operations (Title 3)
+of which old Regulation (EU) 2018/1488
+                                                          10,228               -                  -                                           -
+Operations (Title 3)
+Total REVENUE                                       719,346,498        421,530,140      1,064,410,322         -    29,227,917         29,227,917
+Contribution Agreements (Title 4) R0                                                                                                   1,004,980
+Note: Reactivation of the unused appropriations from the previous years
+
+
+
+
+                                                                          27
+2. Expenditure
+The overall administrative budget for 2026 remains well below the maximum ceiling foreseen under the EuroHPC JU
+Regulation of EUR 92 Million for the entire 2021-2027 Multi-Annual Financial Framework.
+
+
+Table 3 Expenditure Commitment Appropriations
+
+
+
+
+                                                     28
+29
+Table 4 Expenditure Payment Appropriations
+
+
+
+
+                                             30
+31
+Tables 5a and 5b Cash Flow Operational Budget – Title III – EuroHPC grants (Chapter 30)
+Table 5a – Cashflow overview Chapter 30 under DEP, HE and CEF
+
+
+
+
+                                                   32
+Table 5b – Cashflow overview Chapter 30 (Grants) under Horizon2020
+
+
+
+
+                                                 33
+Tables 5c and 5d Cash Flow Operational Budget – Title III – EuroHPC Infrastructure activities (Chapter 31)
+Table 5c – Cashflow overview Chapter 31 under DEP, HE and CEF
+
+
+
+
+Table 5d – Cashflow overview Chapter 31 under Horizon2020
+
+
+
+
+                                                    34
+Table 7: Reactivation of the unused appropriation Budget in 2025 (Operational) - Title 3
+
+
+
+
+Table 7.1: Reactivation of the unused appropriation Budget in 2025 (Operational) - Title 3
+
+
+
+
+3.   Budget structure and details
+
+a)   Title 1: Staff Expenditure
+
+
+Chapter 11 – Salaries and Allowances
+This chapter covers the expenditure for salaries, social security, pension contributions and other related allowances
+of staff. It covers the remuneration cost of establishment plan posts (temporary staff) and external personnel
+(contract staff, Seconded National Experts, interim agents and trainees), in accordance with the Staff Regulations.
+Chapter 12 – Expenditure relating to recruitment
+This chapter covers the expenditure regarding the recruitment process of new staff and the associated
+administrative costs.
+Chapter 13 – Mission and travel expenses
+This chapter covers travel agency fees and the reimbursements of costs of staff having to go on mission / travel for
+business. It covers travel expenses, daily subsistence allowances and ancillary or exceptional expenditure incurred
+by staff, whilst on mission, in the interest of the service. As part of its duties the JU staff will have to travel to various
+conferences, meetings and workshops related to the activities of the Joint Undertaking and to the actions funded.
+Chapter 14 – Socio-medical expenditure and professional development
+
+
+
+
+                                                             35
+This chapter covers the JU contribution to the costs of the Comité des Activités Sociales, (e.g. the “crèche”, the
+“garderie/centre d'études”, the school bus), the medical service, the policy linked to financial assistance to disabled
+persons, the complementary health insurance, contribution of the home office (as per European Commission
+guidelines), and other related activities. It also covers the cost for professional development, training programmes
+and HR related events.
+Chapter 15 – HR administrative services
+
+This chapter covers costs of all SLAs and working arrangements with other EU bodies for HR matters, together with
+specialised external HR legal costs, when required.
+
+
+b) Title 2: Building, Equipment and Operating Costs
+
+
+Chapter 20 – Building and associated costs
+This Chapter covers costs related to the infrastructure including e.g. office overheads and insurance, cleaning and
+maintenance, security and surveillance (where not covered by the SLA with DG HR) and others. The office premises
+are provided by the JU hosting country.
+Chapter 21 – Information Technology
+This Chapter covers costs related to the purchase of computer equipment, video conference equipment, the cost of
+software and also software package maintenance, user support, and others. It includes the procurement and
+maintenance of programme packages and software licenses necessary for the effective operation of the JU, the
+expenditure on services contracts for analysis, programming and technical assistance necessary for the JU, the cost
+of external services contracts to manage and maintain the data and systems, training and other support activities.
+Chapter 22 – Movable property and associated costs
+This Chapter covers the necessary resources to cover the costs of the organisation of the office e.g. office furniture
+needs.
+Chapter 23 – Current administrative expenditure
+This Chapter covers the costs of miscellaneous services related to the agreements signed with other Commission
+offices/services e.g. the CdT (translations) DG BUDG (ABAC, SUMMA & treasury), BOA for Accounting Services, S.G.
+(HAN), EFSA (EUAN SSO), and others.
+It also covers of office supplies, stationery, badges, office material and other consumables necessary for the
+operation of the office. It also includes all correspondence, postage, delivery services costs and telecommunication
+costs (fixed, mobile telephony).
+Chapter 24 – External administrative consultancy and auditing
+This chapter covers the costs for external audit, external consultancies linked to administrative matters & outsourced
+support.
+Chapter 25 – Internal meetings
+This Chapter covers any expenditure linked to formal and internal events and meetings. It covers necessary catering
+costs and any additional costs regarding the organisation.
+Chapter 26 – Legal services
+This Chapter covers the costs for legal assistance, data protection and other legal obligations.
+
+
+                                                         36
+Chapter 27 – Communication, Information & Events
+This Chapter covers the costs regarding Communication activities, events organization, dissemination and
+publication activities in connection with operational activities. It will also cover the costs of internal communication
+expenses.
+Chapter 28 – Experts and associated costs
+This Chapter covers the fees for the work done by experts, travel expenses and daily allowances if applicable. It also
+includes the reimbursement of expenses (travel and accommodation) for experts invited by the Euro HPC to
+meetings/events. (e.g. INFRAG/RIAG members and other experts).
+
+
+c) Title 3: Operational Expenditure
+
+The main purpose of the Joint Undertaking is the indirect implementation of EU budget in the field of High-
+Performance Computing. Detailed description of the operational activities undertaken in 2021 are presented in the
+Work Programme below.
+Chapter 30 – Grants, R&I Activities
+This appropriation related to all expenses linked to the EuroHPC JU R&I activities.
+Table 5a above sets out contributions made to HPC R&I activities established under Regulation 2018/1488 and
+Regulation 2021/1173.
+Chapter 31 – HPC Infrastructure Activities
+This appropriation relates to the ongoing procurement in exascale, the mid-range systems, the quantum systems,
+upgrades, AI factories and the industrial supercomputers.
+Supercomputer maintenance is also foreseen to be paid annually from 2022.
+d) Title 4: Contribution agreements with the European Commission
+
+The main purpose of this Title 4 is to allow the Joint Undertaking to implement contribution agreements with the
+European Commission in order to manage non-core tasks of the JU but activities which complement the JU’s
+mandate. Budgetary credits will be external assigned revenue (R0s).
+Chapter 40, item 4010 – Operational activities under contribution agreements
+Chapter 41, item 4110 – Administrative support to operational agreements
+
+
+
+
+HUMAN RESOURCES
+
+
+In 2026, the JU should remain fully staffed with only standard turnover rates.
+In 2024, the JU finalised its HR strategy, focusing on 7 pillars (talent selection, professional growth, collaboration,
+efficiency, leadership development, employee wellbeing and safe & respectful workplace. The HR Strategy included
+an action plan, which will continue to be implemented in 2026.
+
+
+
+
+                                                          37
+Following the Staff Engagement Survey carried out in 2024, follow-up actions are being carried out during 2025 and
+2026. As customary within EU decentralised bodies, the EuroHPC JU will perform its next Staff Engagement Survey
+in 2026, so every two years.
+Internal communication will be further strengthened in the area of Human Resources, in particular by means of
+continuous development of the intranet pages and dedicated info sessions.
+The JU will continue to participate in the working groups in the context of the Shared Back-Office Arrangement (BOA)
+in various administrative and HR areas, as well as with other relevant working groups, agencies and institutions at
+the level of EUAN (EU Agencies network).
+
+
+Official organigramme of the JU
+The organigramme below presents the current organisational structure of the JU, up to the Head of Unit level.
+
+
+
+
+Priorities for the 2026 recruitments
+Apart from the very few remaining vacant posts being filled-in, reserve lists for the most standard job profiles of the
+EuroHPC JU will be foreseen, in order to be able to recruit faster when staff leaves the organisation, reducing the
+risk of long gaps and reinforcing business continuity.
+
+
+
+
+                                                         38
+Human resources planning for the period of 2021-2027
+
+
+                      2021     2022        2023   2024         2025   2026   2027
+
+ Establishment plan 4          22          27     27           27     27     27
+ posts     Temporary
+ Agents (TA)
+ Contract Agents (CA) 11       25          27     27           27     27     27
+
+ Seconded National 1           0           0      0            0      0      0
+ Experts (SNE)
+
+ Total Staff          16       47          54     54           54     54     54
+
+
+Breakdown of Temporary Staff by grade in 2024 and 2025
+
+
+ Temporary Agents                     Filled-in posts as
+                      2025 TA posts                        2026 TA posts
+ (TA) by grade                        of 31/12/2025
+
+ AD 16
+
+ AD 15                1               1                    1
+
+ AD 14
+
+ AD 13
+
+ AD 12                1               1                    1
+
+ AD 11                1               1                    1
+ AD 10                1               0                    2
+
+ AD 9                 4               5                    5
+
+ AD 8                 6               6                    7
+
+ AD 7                 7               6                    7
+ AD 6                 4               5                    1
+
+ AD 5
+ Total (ADs)          25              25                   25
+
+
+
+ AST 5                                                     1
+
+ AST 4                2               2                    1
+ Total (ASTs)         2               2                    2
+
+
+
+                                                  39
+ Total TA                 27                27                        27
+
+
+Breakdown of external staff by Function Group in 2025 and 2026
+The JU remains within the planned maximum full-time equivalents (FTEs) in terms of contract agents, as foreseen in
+the Legislative Financial Statement (LFS) - 27, with the addition of up to 3 FTEs temporarily allocated to the EuroHPC
+JU linked to the increase of the budget delegated under Horizon Europe and also to support the EU-LAC Contribution
+Agreement.
+
+
+ Contract Agents (CA)          2025 approved     Filled-in posts as        2026 approved
+ Staff                         FTEs              of 31/12/2025             FTEs
+
+ Function Group IV             22                17                        20
+
+ Function Group III            4                 7                         7
+ Function Group II             1                 0                         0
+
+ Total CA staff                27                24                        27
+
+
+
+The 2026 approved function groups in terms of Contract Agents is aligned with the European Commission’s indicative
+financial fiche for the Draft 2026 budget of the Joint Undertaking, except for one FG II who retired in 2025 and who
+has been replaced already in 2025 by a FG III due to a change in responsibilities.
+
+
+
+
+                                                         40
+    ANNEX: WORK PROGRAMME 2024 and 2025- STATUS of CALLS
+
+
+
+
+Action                                Funding        EU          Total          Status
+                                      Rate
+
+Enhancing        competitive    HE    EU 50%         48.6        97.3 Million   2025
+European      microprocessor                         Million
+                                      PS 50%                                    Postponed     to
+technology for HPC
+                                                                                2026
+AI Factories Sovereign Cloud    CEF   100%           Total of    A total of     CEF Credits (29
+and edge-cloud bridges                               29          119 Million    Million)
+                                                     Million,    over a         repurposed for
+                                                     out of      three-year     the deployment
+                                                     which 10    period         of AI Factories
+                                                     Million     starting in    (GB      Decision
+                                                     from        2025           06/2026)
+                                                     2025
+
+Enabling Universal Access and   HE    EU 50%         10          20 Million     2025
+Integration of Quantum                PS 50%         Million                    Call taken over
+Resources
+                                                                                by     Quantum
+                                                                                Challenge
+HPC/QC           Middleware     HE    EU 50%         20          40 Million     2025
+technologies                          PS 50%         Million                    Postponed     to
+                                                                                2026
+
+Quantum application prizes      HE    EU 100%        300,000     300,000        2026
+
+
+Development   of     new        HE    EU50%          2.5         5 Million      2025
+benchmarks   for     HPC,                            Million
+                                      PS 50%                                    Confirmed
+Quantum Computing, and AI
+
+HPC for AI Software Ecosystem   HE    EU50%          8 Million   16 Million     2025
+                                      PS 50%                                    Cancelled
+
+
+Centres of Excellence           HE    EU50%          10          20 Million     2025
+                                                     Million
+                                      PS 50%                                    Call taken over
+                                                                                by Centres of
+                                                                                Excellence call
+
+
+
+
+                                                41
+HPC Applications              HE    EU50%         10          20 Million   2025
+                                    PS 50%        Million                  Call taken over
+                                                                           by Centres of
+                                                                           Excellence call
+
+Continuous integration and    DEP   EU50%         5 Million   10 Million   2025
+deployment platform (CI/CD)
+                                    PS 50%                                 Cancelled
+
+
+
+
+                                             42
+

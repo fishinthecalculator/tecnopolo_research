@@ -1,0 +1,4 @@
+# Git LFS — large bulk data (ANAC public-contract CSVs/zips).
+# Everything else in the repo goes through regular git.
+references/cineca/*.csv filter=lfs diff=lfs merge=lfs -text
+references/cineca/*.zip filter=lfs diff=lfs merge=lfs -text

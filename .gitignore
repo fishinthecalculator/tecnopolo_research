@@ -1,0 +1,7 @@
+# OS junk
+.DS_Store
+
+# NOTE: the ANAC bulk CSVs/zips are committed via Git LFS (see .gitattributes), NOT ignored here.
+# To keep a lean repo without the bulk data instead, delete .gitattributes and uncomment:
+#   references/cineca/*.csv
+#   references/cineca/*.zip

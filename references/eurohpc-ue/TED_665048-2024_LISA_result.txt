@@ -1,0 +1,228 @@
+                                                                                     See the notice on TED website
+
+   665048-2024 - Competition
+   Luxembourg – Super computer – ACQUISITION, DELIVERY, INSTALLATION AND HARDWARE
+   AND SOFTWARE MAINTENANCE OF THE UPGRADE OF THE EUROHPC SUPERCOMPUTER
+   LEONARDO – LISA
+   OJ S 213/2024 31/10/2024
+   Contract or concession notice – standard regime - Change notice
+   Supplies
+
+
+   1. Buyer
+
+      1.1. Buyer
+           Official name: European High-Performance Computing Joint Undertaking
+           Email: tenders@eurohpc-ju.europa.eu
+           Legal type of the buyer: EU institution, body or agency
+           Activity of the contracting authority: General public services
+
+   2. Procedure
+
+      2.1. Procedure
+           Title: ACQUISITION, DELIVERY, INSTALLATION AND HARDWARE AND SOFTWARE
+           MAINTENANCE OF THE UPGRADE OF THE EUROHPC SUPERCOMPUTER LEONARDO –
+           LISA
+           Description: The subject of this call for tenders is the acquisition, delivery, installation and
+           hardware and software maintenance of the upgrade of the EuroHPC Supercomputer Leonardo
+           – LISA.
+           Procedure identifier: 98cd4117-4277-4803-84e4-fae6c38afb49
+           Internal identifier: EUROHPC/2024/OP/0007
+           Type of procedure: Open
+
+     2.1.1. Purpose
+            Main nature of the contract: Supplies
+            Main classification (cpv): 30211100 Super computer
+
+     2.1.3. Value
+            Estimated value excluding VAT: 28 167 942,00 EUR
+
+     2.1.4. General information
+            Additional information: In case of unavailability or disruptions in the functioning of the
+            electronic means of communication provided in Section 5.1.11 in the last 5 calendar days
+            before the time limit for receipt indicated in Section 5.1.12, the contracting authority reserves
+            the right to extend this time limit and publish the extension at the Internet address provided in
+            Section 5.1.11, without a preceding publication of a corrigendum to this notice. Economic
+            operators interested in this procurement are invited to subscribe to the call for tenders at the
+            address in Section 5.1.11 in order to get notified when new information or documents are
+            published.
+            Legal basis:
+            Regulation (EU, Euratom) 2018/1046
+
+     2.1.6. Grounds for exclusion
+
+
+665048-2024                                                                                                Page 1/5
+              Bankruptcy: For the full list of exclusion grounds please consult the procurement documents.
+
+   5. Lot
+
+      5.1. Lot: LOT-0001
+           Title: ACQUISITION, DELIVERY, INSTALLATION AND HARDWARE AND SOFTWARE
+           MAINTENANCE OF THE UPGRADE OF THE EUROHPC SUPERCOMPUTER LEONARDO –
+           LISA
+           Description: The subject of this call for tenders is the acquisition, delivery, installation and
+           hardware and software maintenance of the upgrade of the EuroHPC Supercomputer Leonardo
+           – LISA.
+           Internal identifier: EUROHPC/2024/OP/0007
+
+     5.1.1. Purpose
+            Main nature of the contract: Supplies
+            Main classification (cpv): 30211100 Super computer
+
+     5.1.3. Estimated duration
+            Duration: 48 Months
+
+     5.1.5. Value
+            Estimated value excluding VAT: 28 167 942,00 EUR
+
+     5.1.6. General information
+            Reserved participation:
+            Participation is not reserved.
+            Procurement Project fully or partially financed with EU Funds.
+            The procurement is covered by the Government Procurement Agreement (GPA): no
+
+     5.1.9. Selection criteria
+            Criterion:
+            Type: Suitability to pursue the professional activity
+            Description of selection criterion: Please consult the procurement documents.
+
+              Criterion:
+              Type: Economic and financial standing
+              Description of selection criterion: Please consult the procurement documents.
+
+              Criterion:
+              Type: Technical and professional ability
+              Description of selection criterion: Please consult the procurement documents.
+
+   5.1.10. Award criteria
+           Criterion:
+           Type: Quality
+           Description: Please consult the procurement documents.
+           Category of award weight criterion: Weight (percentage, exact)
+           Award criterion number: 70
+           Criterion:
+           Type: Price
+           Description: Please consult the procurement documents.
+           Category of award weight criterion: Weight (percentage, exact)
+
+665048-2024                                                                                            Page 2/5
+              Award criterion number: 30
+
+   5.1.11. Procurement documents
+           Deadline for requesting additional information: 07/11/2024
+           Address of the procurement documents: https://ec.europa.eu/info/funding-tenders/opportunities
+           /portal/screen/opportunities/tender-details/98cd4117-4277-4803-84e4-fae6c38afb49-CN?
+           #anchorDocuments
+           Ad hoc communication channel:
+           Name: Funding and Tenders Portal
+           URL: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-
+           details/98cd4117-4277-4803-84e4-fae6c38afb49-CN?#anchorDocuments
+
+   5.1.12. Terms of procurement
+           Terms of submission:
+           Electronic submission: Required
+           Address for submission: https://webgate.ec.europa.eu/digit/opsys/esubmission?
+           cftUuid=98cd4117-4277-4803-84e4-fae6c38afb49
+           Languages in which tenders or requests to participate may be submitted: Bulgarian, Czech,
+           Danish, German, Greek, English, Spanish, Estonian, Finnish, French, Irish, Croatian,
+           Hungarian, Italian, Lithuanian, Latvian, Maltese, Dutch, Polish, Portuguese, Romanian, Slovak
+           , Slovenian, Swedish
+           Electronic catalogue: Not allowed
+           Deadline for receipt of tenders: 15/11/2024 17:00:59 (UTC+01:00) Central European Time,
+           Western European Summer Time
+           Duration during which the tender must remain valid: 6 Months
+           Information about public opening:
+           Opening date: 19/11/2024 15:00:00 (UTC+01:00) Central European Time, Western European
+           Summer Time
+           Terms of contract:
+           The execution of the contract must be performed within the framework of sheltered
+           employment programmes: No
+           Electronic invoicing: Allowed
+           Electronic ordering will be used: no
+           Electronic payment will be used: yes
+
+   5.1.15. Techniques
+           Framework agreement:
+           No framework agreement
+           Information about the dynamic purchasing system:
+           No dynamic purchase system
+
+   5.1.16. Further information, mediation and review
+           Review organisation: Court of Justice of the European Union
+           TED eSender: European Commission
+
+   8. Organisations
+
+      8.1. ORG-0001
+           Official name: European High-Performance Computing Joint Undertaking
+           Registration number: EUROHPC
+           Department: EUROHPC.JUDIR - JU Directorate
+
+665048-2024                                                                                          Page 3/5
+              Postal address: 12, Rue Guillaume Kroll, Technopolis Building - Wing E
+              Town: Luxembourg
+              Postcode: L-2920
+              Country subdivision (NUTS): Luxembourg (LU000)
+              Country: Luxembourg
+              Email: tenders@eurohpc-ju.europa.eu
+              Telephone: +32 2 299 11 11
+              Internet address: https://eurohpc-ju.europa.eu/
+              Roles of this organisation:
+              Buyer
+
+      8.1. ORG-0002
+           Official name: Court of Justice of the European Union
+           Registration number: CURIA
+           Postal address: Rue du Fort Niedergrünewald
+           Town: Luxembourg
+           Postcode: L-2925
+           Country subdivision (NUTS): Luxembourg (LU000)
+           Country: Luxembourg
+           Email: GC.Registry@curia.europa.eu
+           Telephone: +352 4303-1
+           Internet address: http://curia.europa.eu
+           Roles of this organisation:
+           Review organisation
+
+      8.1. ORG-0003
+           Official name: European Commission
+           Registration number: EUCOM
+           Postal address: Mondrian (CDMA), Rue du Champ de Mars 21
+           Town: Brussels
+           Postcode: B-1050
+           Country subdivision (NUTS): Arr. de Bruxelles-Capitale/Arr. Brussel-Hoofdstad (BE100)
+           Country: Belgium
+           Email: tenders@eurohpc-ju.europa.eu
+           Telephone: +32 2 299 11 11
+           Internet address: https://commission.europa.eu/
+           Roles of this organisation:
+           TED eSender
+
+   10. Change
+
+              Version of the previous notice to be changed: 50b790aa-d11f-4020-866e-864aed56c710-01
+              Main reason for change: Information updated
+              Description: Extension of deadline upon request from the interested economic operators
+
+   Notice information
+
+              Notice identifier: a5b60255-af24-4c10-b9f4-6c7e604a0ee3 - 01
+              Form type: Competition
+              Notice type: Contract or concession notice – standard regime
+
+
+665048-2024                                                                                        Page 4/5
+              Notice subtype: 16
+              Notice dispatch date: 30/10/2024 10:10:54 (UTC+01:00) Central European Time, Western
+              European Summer Time
+              Languages in which this notice is officially available: English
+              Notice publication number: 665048-2024
+              OJ S issue number: 213/2024
+              Publication date: 31/10/2024
+
+
+
+
+665048-2024                                                                                      Page 5/5
+

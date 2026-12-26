@@ -1,0 +1,202 @@
+                                                                            See the notice on TED website
+
+   578362-2024 - Result
+   Italy – Insurance services – SERVIZIO DI COPERTURA ASSICURATIVA &quot;ALL RISKS
+   ELETTRONICA&quot; LEONARDO - TECNOPOLO
+   OJ S 188/2024 26/09/2024
+   Contract or concession award notice – standard regime
+   Services
+
+
+   1. Buyer
+
+      1.1. Buyer
+           Official name: CINECA - Consorzio Interuniversitario
+           Email: procurement@cineca.it
+           Legal type of the buyer: Body governed by public law
+           Activity of the contracting authority: General public services
+
+   2. Procedure
+
+      2.1. Procedure
+           Title: SERVIZIO DI COPERTURA ASSICURATIVA &quot;ALL RISKS ELETTRONICA&quot;
+           LEONARDO - TECNOPOLO
+           Description: SERVIZIO DI COPERTURA ASSICURATIVA &quot;ALL RISKS
+           ELETTRONICA&quot; LEONARDO - TECNOPOLO
+           Procedure identifier: de892b7f-28e7-4b2a-aad8-d7b15fd806eb
+           Previous notice: 119659-2024
+           Type of procedure: Open
+
+     2.1.1. Purpose
+            Main nature of the contract: Services
+            Main classification (cpv): 66510000 Insurance services
+
+     2.1.3. Value
+            Estimated value excluding VAT: 840 000,00 EUR
+
+     2.1.4. General information
+            Legal basis:
+            Directive 2014/24/EU
+
+   5. Lot
+
+      5.1. Lot: LOT-0001
+           Title: SERVIZIO DI COPERTURA ASSICURATIVA &quot;ALL RISKS ELETTRONICA&quot;
+           LEONARDO - TECNOPOLO
+           Description: SERVIZIO DI COPERTURA ASSICURATIVA &quot;ALL RISKS
+           ELETTRONICA&quot; LEONARDO - TECNOPOLO
+           Internal identifier: 1
+
+     5.1.1. Purpose
+            Main nature of the contract: Services
+            Main classification (cpv): 66510000 Insurance services
+
+
+578362-2024                                                                                       Page 1/4
+              Additional classification (cpv): 66510000 Insurance services
+              Options:
+              Description of the options: Opzione di proroga per 35.000,00 euro
+
+     5.1.2. Place of performance
+            Town: Bologna
+            Country subdivision (NUTS): Bologna (ITH55)
+            Country: Italy
+            Additional information: BOLOGNA (BO)
+
+     5.1.4. Renewal
+            Maximum renewals: 0
+
+     5.1.6. General information
+            Procurement Project not financed with EU Funds.
+            The procurement is covered by the Government Procurement Agreement (GPA): no
+
+   5.1.10. Award criteria
+           Criterion:
+           Type: Price
+           Description: Prezzo
+           Category of award weight criterion: Weight (percentage, exact)
+           Award criterion number: 20
+           Criterion:
+           Type: Quality
+           Description: Recesso per sinistro
+           Category of award weight criterion: Weight (percentage, exact)
+           Award criterion number: 10
+           Criterion:
+           Type: Quality
+           Description: Limite massimo di indennizzo
+           Category of award weight criterion: Weight (percentage, exact)
+           Award criterion number: 20
+           Criterion:
+           Type: Quality
+           Description: Franchigia e/o Scoperti
+           Category of award weight criterion: Weight (percentage, exact)
+           Award criterion number: 20
+           Criterion:
+           Type: Quality
+           Description: Sottolimiti di indennizzo, franchigie e/o scoperti
+           Category of award weight criterion: Weight (percentage, exact)
+           Award criterion number: 30
+
+   5.1.15. Techniques
+           Framework agreement:
+           No framework agreement
+           Information about the dynamic purchasing system:
+           No dynamic purchase system
+
+   5.1.16. Further information, mediation and review
+           Review organisation: Tribunale Amministrativo Regionale Emilia-Romagna, sede di Bologna
+
+578362-2024                                                                                    Page 2/4
+   6. Results
+
+              Value of all contracts awarded in this notice: 623 800,00 EUR
+
+      6.1. Result lot identifier: LOT-0001
+           Winner selection status: At least one winner was chosen.
+
+     6.1.2. Information about winners
+            Winner:
+            Official name: AIG EUROPE SA Rappresentanza Generale per l' Italia
+            Tender:
+            Tender identifier: LOT-0001
+            Identifier of lot or group of lots: LOT-0001
+            Value of the tender: 623 800,00 EUR
+            Contract information:
+            Identifier of the contract: G00794
+            Title: SERVIZIO DI COPERTURA ASSICURATIVA "ALL RISKS ELETTRONICA" LEONARDO
+            - TECNOPOLO
+            Date on which the winner was chosen: 28/03/2024
+            Date of the conclusion of the contract: 14/08/2024
+
+     6.1.4. Statistical information
+            Received tenders or requests to participate:
+            Type of received submissions: Tenders
+            Number of tenders or requests to participate received: 1
+
+   8. Organisations
+
+      8.1. ORG-0001
+           Official name: CINECA - Consorzio Interuniversitario
+           Registration number: 00317740371
+           Postal address: Via Magnanelli, 6/3
+           Town: Casalecchio di Reno (Bologna)
+           Postcode: 40033
+           Country subdivision (NUTS): Bologna (ITH55)
+           Country: Italy
+           Contact point: Ufficio Procurement
+           Email: procurement@cineca.it
+           Telephone: 0516171711
+           Internet address: https://www.cineca.it/
+           Buyer profile: https://cinecaerp.ubuy.cineca.it/Appalti/
+           Roles of this organisation:
+           Buyer
+
+      8.1. ORG-0002
+           Official name: Tribunale Amministrativo Regionale Emilia-Romagna, sede di Bologna
+           Registration number: 92004480379
+           Postal address: Massimo D'Azeglio, 54
+           Town: Bologna
+           Postcode: 40123
+           Country subdivision (NUTS): Bologna (ITH55)
+
+578362-2024                                                                                    Page 3/4
+              Country: Italy
+              Email: bo_pat_deposito@pec.ga-cert.it
+              Telephone: +39 0514293101
+              Internet address: https://www.giustizia-amministrativa.it/
+              Roles of this organisation:
+              Review organisation
+
+      8.1. ORG-0003
+           Official name: AIG EUROPE SA Rappresentanza Generale per l' Italia
+           Registration number: 97819940152
+           Postal address: PIAZZA VETRA, 17
+           Town: MILANO (MI)
+           Postcode: 20123
+           Country subdivision (NUTS): Milano (ITC4C)
+           Country: Italy
+           Contact point: gare@assib.it
+           Email: gare@assib.it
+           Telephone: +39 0236901
+           Roles of this organisation:
+           Tenderer
+           Winner of these lots: LOT-0001
+
+   Notice information
+
+              Notice identifier: f5f0a597-249b-4b4c-a812-aef2ebf8a445 - 01
+              Form type: Result
+              Notice type: Contract or concession award notice – standard regime
+              Notice subtype: 29
+              Notice dispatch date: 24/09/2024 13:15:38 (UTC+02:00) Eastern European Time, Central
+              European Summer Time
+              Languages in which this notice is officially available: Italian
+              Notice publication number: 578362-2024
+              OJ S issue number: 188/2024
+              Publication date: 26/09/2024
+
+
+
+
+578362-2024                                                                                          Page 4/4
+

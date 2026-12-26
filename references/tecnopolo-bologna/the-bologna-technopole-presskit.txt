@@ -1,0 +1,105 @@
+The Bologna Technopole
+
+The Bologna Technopole is developed on the 140,000 square meters of the former Tobacco Factory of
+the city, designed and built in the 1950s by Pier Luigi Nervi with solutions that have made architectural
+history. The ongoing operation also represents an important urban redevelopment intervention: the
+spaces are now reinterpreted to host internationally significant supercomputing infrastructures, such as
+the Data Centre of the European Centre for Medium-Range Weather Forecasts (ECMWF) and the
+European supercomputer Leonardo, cutting-edge research and development activities, common areas
+for incubators, and the headquarters of some important Italian and international scientific institutes and
+research centers.
+
+
+
+
+ECMWF Data Centre
+
+The first infrastructure present at the Technopole is the Data Centre of the European Centre for
+Medium-Range Weather Forecasts (ECMWF), an international organization based in Reading (UK) with
+the participation of 23 member states, including Italy, and 12 cooperating countries. The new HPC
+technologies led ECMWF to find a new location for its 'technological heart': the choice fell on the
+Bologna Technopole, proposed by the Italian Government in 2016-17. Despite the delays and difficulties
+caused by the Covid pandemic, the spaces intended to host the European Data Centre were completed
+in 730 days. Two of the world's most powerful High-Performance Computing (HPC) systems have been
+installed there. The ECMWF Data Centre covers an area of 21,500 square meters within the Technopole.
+The infrastructure is fully operational 24/7 and houses the largest European data archive in
+meteorology. This building has obtained the LEED PLATINUM energy certification, held by very few Data
+Centres worldwide.
+
+Leonardo Supercomputer and EuroHPC
+The Technopole is also home to Leonardo, the €240 million European supercomputer: €120 million for
+the machine funded by the European Union, €120 million by the Italian Government for setup and
+management, plus the regional funding for the structure. The project, proposed by Cineca and INFN on
+behalf of the Italian Government, was chosen by the EuroHPC Joint Undertaking, the European joint
+venture tasked with acquiring, creating, and implementing a cutting-edge high-performance computing
+(HPC) infrastructure across Europe and supporting a research and innovation program to develop
+technologies and machines (hardware), as well as applications (software) for supercomputers. This
+building is also fully operational and has obtained the LEED PLATINUM energy certification. INFN also
+has its data center in these spaces.
+
+IT4LIA AI Factory
+
+While the upgrading activities of Leonardo are already underway, at the end of 2024, the European
+High-Performance Computing Joint Undertaking announced the outcome of the call launched last
+September for the creation of the first European AI Factories, selecting the IT4LIA AI Factory project, the
+initiative proposed by Italy, with the participation of Austria and Slovenia, and co-financed by the
+Ministry of University and Research, the National Cybersecurity Agency (ACN), the Emilia-Romagna
+Region, the Cineca consortium, the National Institute of Nuclear Physics (INFN), the ItalyMeteo Agency,
+the Italian Institute of Artificial Intelligence for Industry (AI4I), and the Bruno Kessler Foundation (FBK).
+The initiative, coordinated as the hosting entity by Cineca, also involves other national institutions and
+entities, including the ICSC Foundation – National Research Center in HPC Big Data and Quantum
+Computing and Confindustria. The core of the project is the creation of an advanced supercomputer,
+optimized for artificial intelligence, which will be installed at the Technopole. This infrastructure, among
+the most powerful in the world, will become a strategic asset to position Italy as a leader in AI
+processing in Europe. The project also includes the development of applications and services aimed at
+creating an ecosystem to support businesses. The project benefits from a total investment of
+approximately €430 million, equally co-financed by Italy and the EuroHPC joint initiative. Cineca is
+responsible for coordinating the implementation of the supercomputer and managing the connected
+infrastructures.
+
+Building for International Research Activities
+
+This new building, under construction, is co-financed by the Ministry of Foreign Affairs and International
+Relations with €40 million and will host international entities and research institutions in the fields of
+meteorology and climatology: the CMCC- Euro-Mediterranean Center on Climate Change, the
+ItalyMeteo Agency, the UNU AI - the 14th institute of the United Nations University being established,
+as well as spaces for research centers engaged in international projects.
+
+City of Science
+
+Overall, in addition to the Data Centre of the European Centre for Medium-Range Weather Forecasts
+and the Leonardo supercomputer, the Technopole is already set to host, among others:
+
+       •   ENEA Research Center in the fields of renewable energy and circular economy;
+       •   University of Bologna Research Center;
+       •   Biobanks and life sciences of the Rizzoli Orthopedic Institute;
+       •   National Competence Center BI-REX for Industry 4.0;
+       •   ART-ER, the consortium company of the Emilia-Romagna Region for research and
+           innovation, which associates all the universities and national research centers present in the
+           Emilia-Romagna Region.
+The International Foundation Big Data & Artificial Intelligence for Human Development (IFAB) will also
+have its operational headquarters within the Technopole.
+
+Institutional Reception Activities
+
+The Emilia-Romagna Region has renovated the Botti B4 warehouse, already in use since mid-July 2024,
+owned by the region, serving the Region and the entities operating at the Technopole. The building
+hosted the G7 Science and Technology in July 2024 and national and international events and
+conferences, particularly on the topic of Big Data and Artificial Intelligence, as well as hosting
+institutional delegations. The intervention saw the recovery of the last unused Botti, located between
+the ECMWF Data Centre and the INFN/CINECA headquarters, which was equipped with advanced
+multimedia systems.
+
+Thermal Power Plant
+
+The Emilia-Romagna Region is starting the construction of a plant dedicated to cooling and heating
+some buildings of the Technopole, through project financing.
+
+Citizen Science
+
+Thanks to the Program Agreement signed between the Emilia-Romagna Region and the Municipality of
+Bologna, a new building is planned to be used by the Municipality in collaboration with ART-ER for the
+implementation of citizen science activities. The building will be located at the corner of Via Manifattura
+and Via Ferrarese, right at the beginning of the Via della Conoscenza, the physical-thematic path
+promoted by the Municipality of Bologna that connects the city's scientific excellences.
+
