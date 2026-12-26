@@ -39,14 +39,14 @@ Legend: `[WB]` = Wayback snapshot exists; `[noWB]` = no snapshot yet (live URL +
 | [economiadellospazio-hpc-italia.html](stampa/economiadellospazio-hpc-italia.html) | https://www.economiadellospazio.it/high-performace-computing-italia/ | 2026-12-26 | [noWB] |
 
 ## cineca/ — ANAC BDNCP open data (public contracts)
-Source portal: https://dati.anticorruzione.it/opendata/ (CKAN API, browser UA). Method in [`AGENTS.md`](../AGENTS.md) §9.
+Source portal: https://dati.anticorruzione.it/opendata/ (CKAN API, browser UA). Method in [`AGENTS.md`](../AGENTS.md#9-confirming-direct-contracts-cineca--leonardo-spa) §9.
 | Committed | What it is |
 |---|---|
-| [leonardo_spa_cigs.txt](cineca/leonardo_spa_cigs.txt) | Derived: 107 unique CIGs where Leonardo S.p.A. (CF `00401990585`) is winner ([F18](../FACTS.md), [F19](../FACTS.md)) |
-| *(not committed)* `stazioni-appaltanti_csv.csv` | Buyer registry → CINECA CF `00317740371` ([F17](../FACTS.md)) |
+| [leonardo_spa_cigs.txt](cineca/leonardo_spa_cigs.txt) | Derived: 107 unique CIGs where Leonardo S.p.A. (CF `00401990585`) is winner ([F18](../FACTS.md#f18--leonardo-spa-cf-00401990585-appears-107-as-a-public-contract-winner-in-anac), [F19](../FACTS.md#f19--no-cinecaleonardo-spa-public-procurement-found-intersection--0)) |
+| *(not committed)* `stazioni-appaltanti_csv.csv` | Buyer registry → CINECA CF `00317740371` ([F17](../FACTS.md#f17--cinecas-official-tax-code-from-anac-buyer-registry)) |
 | *(not committed)* `20261201-aggiudicatari_csv.csv` | Winners (2026-12 snapshot) |
 | *(not committed)* `20261201-aggiudicazioni_csv.csv` | Awards (cig + importo) |
-| *(not committed)* `20261101-cig_csv.csv`, `cig_csv_2024_12.csv`, `cig_csv_2025_12.csv` | Tender→buyer (`cf_amministrazione_appaltante`) — intersection with Leonardo CIGs = 0 ([F19](../FACTS.md)) |
+| *(not committed)* `20261101-cig_csv.csv`, `cig_csv_2024_12.csv`, `cig_csv_2025_12.csv` | Tender→buyer (`cf_amministrazione_appaltante`) — intersection with Leonardo CIGs = 0 ([F19](../FACTS.md#f19--no-cinecaleonardo-spa-public-procurement-found-intersection--0)) |
 
 ## Online-only sources cited in FACTS.md (not downloaded)
 | URL | Wayback |

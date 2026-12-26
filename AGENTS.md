@@ -138,15 +138,15 @@ sloppy reporting and must be kept strictly separate in every fact and note.
 
 ## 8. Current status / next steps
 
-- Evidence base established (see [`FACTS.md`](FACTS.md), F1–F16): Leonardo S.p.A.↔CINECA MoU
+- Evidence base established (see [FACTS.md](FACTS.md), [F1](FACTS.md#f1--the-tecnopolo-di-bologna-is-a-public-researchhpc-campus)–[F16](FACTS.md#f16--ownershipaccess-model-eurohpc-ju-owns-leonardo-jointly-with-italy-cineca-hosting)): Leonardo S.p.A.↔CINECA MoU
   (18/12/2024); EuroHPC access policy + 2026 work programme opening the door to
   defence/security use; IT4LIA AI Factory + "Frontier AI" candidacy; the 13/07/2026 shared
   governance accord; the €28.17M LISA upgrade procurement.
-- **Target person + request drafted** (see [`REQUEST.md`](REQUEST.md)): Michele de Pascale
+- **Target person + request drafted** (see [`REQUEST.md`](REQUEST.md#2-the-request--italian-ready-to-adaptsend)): Michele de Pascale
   (Presidente Regione Emilia-Romagna); over-ambitious 6-point request with a 130%/70% strategy.
   The full argument is in [`reasoning.md`](reasoning.md).
-- **Remaining:** verify the Region PEC/URP contact and send (see [`REQUEST.md`](REQUEST.md) §5).
-  The direct-contract question is answered via ANAC (see §9): no CINECA→Leonardo S.p.A. procurement found.
+- **Remaining:** verify the Region PEC/URP contact and send (see [`REQUEST.md`](REQUEST.md#5-delivery-checklist-remaining) §5).
+  The direct-contract question is answered via ANAC (see [§9](#9-confirming-direct-contracts-cineca--leonardo-spa)): no CINECA→Leonardo S.p.A. procurement found.
 
 ## 9. Confirming direct contracts (CINECA ↔ Leonardo S.p.A.)
 
@@ -165,7 +165,7 @@ It exposes a CKAN API + bulk CSV at `https://dati.anticorruzione.it/opendata/`
   2. `grep '00401990585' 20261201-aggiudicatari_csv.csv | cut -d';' -f1 | tr -d '"' | sort -u > leonardo_spa_cigs.txt`
   3. For each `cig` month: `grep -f leonardo_spa_cigs.txt <month>.csv | grep -c '00317740371'` (non-zero = direct contract).
 - **Result (2026-12): intersection = 0** in the checked months (2026-11 delta; 2024-12; 2025-12) —
-  see [`FACTS.md`](FACTS.md) F17–F19. The CINECA↔Leonardo S.p.A. relationship is the 18/12/2024 MoU /
+  see [F17](FACTS.md#f17--cinecas-official-tax-code-from-anac-buyer-registry)–[F19](FACTS.md#f19--no-cinecaleonardo-spa-public-procurement-found-intersection--0). The CINECA↔Leonardo S.p.A. relationship is the 18/12/2024 MoU /
   2020 accordo quadro, **not a public procurement**. To be exhaustive, repeat step 3 over every `cig-YYYY` month.
 - The bulk CSVs/zips are git-ignored (see [`references/README.md`](references/README.md) and
   [`.gitignore`](.gitignore)); re-download them with the URLs above.

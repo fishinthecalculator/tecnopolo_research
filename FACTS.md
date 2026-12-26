@@ -157,8 +157,8 @@ relationship is the 18/12/2024 MoU / 2020 accordo quadro, not a paid procurement
 - **Target person:** **Michele de Pascale**, Presidente della Regione Emilia-Romagna (signed the
   13/07/2026 governance accord; the Region co-funds IT4LIA and is the lead public authority for
   the Tecnopolo). Supporting targets: Vincenzo Colla (VP, direct "Tecnopolo di Bologna"
-  delegation) and Matteo Lepore (Sindaco). Full drafted request: [REQUEST.md](REQUEST.md).
-- **Connecting logic** (F1–F16): the campus is public money (F2, F3, F15), is governed publicly
-  (F14), but hosts a defence-company partnership (F6–F10) while EuroHPC rules now permit
-  defence/security use (F11–F13) — and no binding civilian-only guarantee exists. That gap is
+  delegation) and Matteo Lepore (Sindaco). Full drafted request: [REQUEST.md](REQUEST.md#2-the-request--italian-ready-to-adaptsend).
+- **Connecting logic** ([F1](FACTS.md#f1--the-tecnopolo-di-bologna-is-a-public-researchhpc-campus)–[F16](FACTS.md#f16--ownershipaccess-model-eurohpc-ju-owns-leonardo-jointly-with-italy-cineca-hosting)): the campus is public money ([F2](FACTS.md#f2--the-leonardo-supercomputer-is-public-money-240m-eu--italy), [F3](FACTS.md#f3--it4lia-ai-factory-430m-will-be-installed-at-the-tecnopolo-hosted-by-cineca), [F15](FACTS.md#f15--the-leonardo-upgrade-lisa-is-a-further-2817m-of-public-procurement)), is governed publicly
+  ([F14](FACTS.md#f14--shared-public-governance-of-the-tecnopolo-dama-was-established-on-13-july-2026)), but hosts a defence-company partnership ([F6](FACTS.md#f6--leonardo-spa-and-cineca-signed-a-mou-on-18122024)–[F10](FACTS.md#f10--leonardo-spa-is-explicitly-a-defence-company-the-mou-states-it-in-black-and-white)) while EuroHPC rules now permit
+  defence/security use ([F11](FACTS.md#f11--eurohpc-access-policy-decision-662025-amendment-5-allows-dual-use-cybersecurity-and-security-and-defence-access)–[F13](FACTS.md#f13--the-eurohpc-regulation-has-been-amended-repeatedly-toward-aiquantum-gigafactories-with-defence-amendments-on-top)) — and no binding civilian-only guarantee exists. That gap is
   the target of the request. Full reasoning: [reasoning.md](reasoning.md).

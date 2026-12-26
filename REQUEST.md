@@ -13,9 +13,9 @@ F-numbers refer to the numbered facts in [`FACTS.md`](FACTS.md).
 Why him (evidence-backed):
 - He **signed the 13/07/2026 "Accordo interistituzionale"** that created the Tecnopolo DAMA's
   shared governance (Cabina di regia + Comitato di indirizzo strategico) — i.e. he personally
-  claims public "governance" over the campus ([`FACTS.md`](FACTS.md) F14).
+  claims public "governance" over the campus ([F14](FACTS.md#f14--shared-public-governance-of-the-tecnopolo-dama-was-established-on-13-july-2026)).
 - The **Regione co-funds the IT4LIA AI Factory** and co-owns the Tecnopolo site through ART-ER
-  and the Program Agreement with the Comune ([`FACTS.md`](FACTS.md) F3, F14).
+  and the Program Agreement with the Comune ([F3](FACTS.md#f3--it4lia-ai-factory-430m-will-be-installed-at-the-tecnopolo-hosted-by-cineca), [F14](FACTS.md#f14--shared-public-governance-of-the-tecnopolo-dama-was-established-on-13-july-2026)).
 - He is the most senior elected official with *direct, grantable* authority over the campus's
   public conditions of use (a Giunta delibera is within his/its power), whereas the MUR/EuroHPC
   levers are further away and harder to force.
@@ -101,12 +101,12 @@ and then some. Points 4–6 are the "negotiating buffer" that makes the core ask
 
 ## 4. Evidence chain (attach as an annex)
 
-- Public money: Leonardo €240M ([F2](FACTS.md)), IT4LIA ~€430M ([F3](FACTS.md)), LISA €28.17M ([F15](FACTS.md)).
+- Public money: Leonardo €240M ([F2](FACTS.md#f2--the-leonardo-supercomputer-is-public-money-240m-eu--italy)), IT4LIA ~€430M ([F3](FACTS.md#f3--it4lia-ai-factory-430m-will-be-installed-at-the-tecnopolo-hosted-by-cineca)), LISA €28.17M ([F15](FACTS.md#f15--the-leonardo-upgrade-lisa-is-a-further-2817m-of-public-procurement)).
 - Defence-company tie: Leonardo S.p.A.↔CINECA MoU 18/12/2024, AD&S + military programmes
-  ([F6–F10](FACTS.md)), full text in [references/leonardo-spa/ComLDO_Accordo_Cineca_18_12_2024_ITA.txt](references/leonardo-spa/ComLDO_Accordo_Cineca_18_12_2024_ITA.txt).
-- Policy opening: EuroHPC access "dual use" + "security and defence" ([F11](FACTS.md)), 2026 WP ReArm/
-  Defence Omnibus ([F12](FACTS.md)), regulation amendments ([F13](FACTS.md)).
-- Authority: shared governance accord 13/07/2026 signed by de Pascale ([F14](FACTS.md)).
+  ([F6](FACTS.md#f6--leonardo-spa-and-cineca-signed-a-mou-on-18122024)–[F10](FACTS.md#f10--leonardo-spa-is-explicitly-a-defence-company-the-mou-states-it-in-black-and-white)), full text in [references/leonardo-spa/ComLDO_Accordo_Cineca_18_12_2024_ITA.txt](references/leonardo-spa/ComLDO_Accordo_Cineca_18_12_2024_ITA.txt).
+- Policy opening: EuroHPC access "dual use" + "security and defence" ([F11](FACTS.md#f11--eurohpc-access-policy-decision-662025-amendment-5-allows-dual-use-cybersecurity-and-security-and-defence-access)), 2026 WP ReArm/
+  Defence Omnibus ([F12](FACTS.md#f12--eurohpc-2026-work-programme-decision-62026-is-explicitly-re-oriented-by-eu-defence-instruments)), regulation amendments ([F13](FACTS.md#f13--the-eurohpc-regulation-has-been-amended-repeatedly-toward-aiquantum-gigafactories-with-defence-amendments-on-top)).
+- Authority: shared governance accord 13/07/2026 signed by de Pascale ([F14](FACTS.md#f14--shared-public-governance-of-the-tecnopolo-dama-was-established-on-13-july-2026)).
 
 ---
 
@@ -115,11 +115,11 @@ and then some. Points 4–6 are the "negotiating buffer" that makes the core ask
 - [ ] Verify the Region's current PEC/URP address and the Sindaco/VP contacts.
 - [x] Direct-contract question answered via ANAC BDNCP open data: **no CINECA→Leonardo S.p.A.
       procurement found** (intersection = 0 in the months checked); the tie is the 18/12/2024 MoU,
-      not a paid contract ([`FACTS.md`](FACTS.md) F17–F19). The CINECA transparency portal (for
+      not a paid contract ([F17](FACTS.md#f17--cinecas-official-tax-code-from-anac-buyer-registry)–[F19](FACTS.md#f19--no-cinecaleonardo-spa-public-procurement-found-intersection--0)). The CINECA transparency portal (for
       convenzioni) remains Cloudflare-blocked — use a real browser or a FOIA/access request if needed.
-- [x] LISA winner confirmed (**Eviden**/Atos) and value (€28.17M) — see [`FACTS.md`](FACTS.md) F15.
+- [x] LISA winner confirmed (**Eviden**/Atos) and value (€28.17M) — see [F15](FACTS.md#f15--the-leonardo-upgrade-lisa-is-a-further-2817m-of-public-procurement).
 - [x] Region's 13/07/2026 press release attached as authority reference — clean text at
       [references/regione-emilia-romagna/2026-07-13_governance-condivisa-tecnopolo-dama.txt](references/regione-emilia-romagna/2026-07-13_governance-condivisa-tecnopolo-dama.txt)
       (signatories, governance structure, "guida pubblica"/"governance pubblica forte" quotes, 5-year
-      duration) — see [FACTS.md](FACTS.md) F14.
+      duration) — see [F14](FACTS.md#f14--shared-public-governance-of-the-tecnopolo-dama-was-established-on-13-july-2026).
 - [ ] Send; set a follow-up reminder for the statutory reply deadline.
